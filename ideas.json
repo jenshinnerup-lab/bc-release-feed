@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22",
+  "generated_at": "2026-11-29",
   "source": "Derived from Microsoft's public Business Central Ideas portal (aka.ms/bcideas). Titles are the authors'; author names are left out.",
   "ideas": [
     {
@@ -295,7 +295,7 @@
       "title": "Combine filters through selection in lookup",
       "status": "Under Review",
       "planned_for": "",
-      "votes": 305,
+      "votes": 306,
       "category": "General",
       "area": "Unclassified",
       "created": "2020-01-15",
@@ -507,6 +507,18 @@
       "feature_id": ""
     },
     {
+      "id": "9af11fb6-7aec-ea11-bf21-0003ff68daff",
+      "title": "Physical Invetnory > Calculate Inventory Physical Quantity wtih a Date Filter Back in Time",
+      "status": "Under Review",
+      "planned_for": "",
+      "votes": 254,
+      "category": "Inventory",
+      "area": "Supply chain management",
+      "created": "2020-09-01",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=9af11fb6-7aec-ea11-bf21-0003ff68daff",
+      "feature_id": ""
+    },
+    {
       "id": "069e9046-ae1b-ea11-b265-0003ff68aeb1",
       "title": "Add trigger to pages for intercepting the \"We paused while you were away. Please refresh to continue.\" event",
       "status": "Under Review",
@@ -516,18 +528,6 @@
       "area": "Development",
       "created": "2019-12-11",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=069e9046-ae1b-ea11-b265-0003ff68aeb1",
-      "feature_id": ""
-    },
-    {
-      "id": "9af11fb6-7aec-ea11-bf21-0003ff68daff",
-      "title": "Physical Invetnory > Calculate Inventory Physical Quantity wtih a Date Filter Back in Time",
-      "status": "Under Review",
-      "planned_for": "",
-      "votes": 253,
-      "category": "Inventory",
-      "area": "Supply chain management",
-      "created": "2020-09-01",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=9af11fb6-7aec-ea11-bf21-0003ff68daff",
       "feature_id": ""
     },
     {
@@ -567,6 +567,18 @@
       "feature_id": ""
     },
     {
+      "id": "e1a72ac3-e6ae-ea11-8b71-0003ff68b7e1",
+      "title": "Add Expiration Date for Physical Inventory Orders / Recordings",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 237,
+      "category": "Inventory",
+      "area": "Supply chain management",
+      "created": "2020-06-15",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=e1a72ac3-e6ae-ea11-8b71-0003ff68b7e1",
+      "feature_id": ""
+    },
+    {
       "id": "f7e87a45-fe5a-eb11-8fed-0003ff68c3d2",
       "title": "[IP Protection] Ability to debug app without ShowMyCode=true",
       "status": "Completed",
@@ -576,18 +588,6 @@
       "area": "Development",
       "created": "2021-01-20",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=f7e87a45-fe5a-eb11-8fed-0003ff68c3d2",
-      "feature_id": ""
-    },
-    {
-      "id": "e1a72ac3-e6ae-ea11-8b71-0003ff68b7e1",
-      "title": "Add Expiration Date for Physical Inventory Orders / Recordings",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 236,
-      "category": "Inventory",
-      "area": "Supply chain management",
-      "created": "2020-06-15",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=e1a72ac3-e6ae-ea11-8b71-0003ff68b7e1",
       "feature_id": ""
     },
     {
@@ -655,7 +655,7 @@
       "title": "Enable Version Control or Opt-Out for App Updates During Major Version Transitions",
       "status": "New",
       "planned_for": "",
-      "votes": 221,
+      "votes": 222,
       "category": "Tenant Administration",
       "area": "Governance and administration",
       "created": "2025-06-13",
@@ -699,6 +699,18 @@
       "feature_id": ""
     },
     {
+      "id": "d64a311e-6ef6-e911-b862-0003ff68d4fc",
+      "title": "Disassembly /production Orders",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 216,
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2019-10-24",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=d64a311e-6ef6-e911-b862-0003ff68d4fc",
+      "feature_id": ""
+    },
+    {
       "id": "01e31b0a-a3d9-ef11-95f5-6045bd8417e6",
       "title": "Eudr Compliance in BC",
       "status": "Under Review",
@@ -708,18 +720,6 @@
       "area": "Sustainability management",
       "created": "2025-01-23",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=01e31b0a-a3d9-ef11-95f5-6045bd8417e6",
-      "feature_id": ""
-    },
-    {
-      "id": "d64a311e-6ef6-e911-b862-0003ff68d4fc",
-      "title": "Disassembly /production Orders",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 214,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2019-10-24",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=d64a311e-6ef6-e911-b862-0003ff68d4fc",
       "feature_id": ""
     },
     {
@@ -835,7 +835,7 @@
       "title": "One-to-Many Manufacturing",
       "status": "Under Review",
       "planned_for": "",
-      "votes": 202,
+      "votes": 204,
       "category": "Manufacturing",
       "area": "Manufacturing",
       "created": "2019-04-12",
@@ -895,7 +895,7 @@
       "title": "Item Availability by Timeline - to show graphical information",
       "status": "Needs Votes",
       "planned_for": "",
-      "votes": 195,
+      "votes": 196,
       "category": "Inventory",
       "area": "Supply chain management",
       "created": "2019-06-28",
@@ -1279,7 +1279,7 @@
       "title": "Allow Item Attributes to be extensible for other master records",
       "status": "Under Review",
       "planned_for": "",
-      "votes": 167,
+      "votes": 168,
       "category": "Inventory",
       "area": "Supply chain management",
       "created": "2018-12-21",
@@ -1335,6 +1335,18 @@
       "feature_id": ""
     },
     {
+      "id": "d03cc69a-f8f9-e811-a140-0003ff68bbb7",
+      "title": "Length, Width, Height (L x W x H) on Items",
+      "status": "Under Review",
+      "planned_for": "",
+      "votes": 164,
+      "category": "Inventory",
+      "area": "Supply chain management",
+      "created": "2018-12-07",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=d03cc69a-f8f9-e811-a140-0003ff68bbb7",
+      "feature_id": ""
+    },
+    {
       "id": "7d2b14ec-1705-e811-80c0-00155d7c7f0c",
       "title": "Backup and restore",
       "status": "Completed",
@@ -1344,18 +1356,6 @@
       "area": "Governance and administration",
       "created": "2018-01-30",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=7d2b14ec-1705-e811-80c0-00155d7c7f0c",
-      "feature_id": ""
-    },
-    {
-      "id": "d03cc69a-f8f9-e811-a140-0003ff68bbb7",
-      "title": "Length, Width, Height (L x W x H) on Items",
-      "status": "Under Review",
-      "planned_for": "",
-      "votes": 163,
-      "category": "Inventory",
-      "area": "Supply chain management",
-      "created": "2018-12-07",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=d03cc69a-f8f9-e811-a140-0003ff68bbb7",
       "feature_id": ""
     },
     {
@@ -1375,11 +1375,23 @@
       "title": "Item Journal Approvals",
       "status": "Needs Votes",
       "planned_for": "",
-      "votes": 160,
+      "votes": 161,
       "category": "Inventory",
       "area": "Supply chain management",
       "created": "2019-12-05",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=425fbf3e-9f17-ea11-b265-0003ff6893a2",
+      "feature_id": ""
+    },
+    {
+      "id": "14bb2a55-6d99-ec11-826d-0003ff45e043",
+      "title": "Dynamic Subject for Email in Business Central",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 160,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2022-03-01",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=14bb2a55-6d99-ec11-826d-0003ff45e043",
       "feature_id": ""
     },
     {
@@ -1395,18 +1407,6 @@
       "feature_id": ""
     },
     {
-      "id": "14bb2a55-6d99-ec11-826d-0003ff45e043",
-      "title": "Dynamic Subject for Email in Business Central",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 159,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2022-03-01",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=14bb2a55-6d99-ec11-826d-0003ff45e043",
-      "feature_id": ""
-    },
-    {
       "id": "8ce3f6d9-f352-ea11-b699-0003ff68dcb2",
       "title": "Correct Posted Service Invoices",
       "status": "Under Review",
@@ -1416,6 +1416,18 @@
       "area": "Service and support",
       "created": "2020-02-19",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=8ce3f6d9-f352-ea11-b699-0003ff68dcb2",
+      "feature_id": ""
+    },
+    {
+      "id": "e49edc3b-4fb4-ea11-8b71-0003ff68f609",
+      "title": "Special Orders Option to allow reserve items",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 158,
+      "category": "Sales",
+      "area": "Sales and marketing",
+      "created": "2020-06-22",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=e49edc3b-4fb4-ea11-8b71-0003ff68f609",
       "feature_id": ""
     },
     {
@@ -1431,15 +1443,15 @@
       "feature_id": ""
     },
     {
-      "id": "e49edc3b-4fb4-ea11-8b71-0003ff68f609",
-      "title": "Special Orders Option to allow reserve items",
+      "id": "ccc7fc2b-5ada-e911-b3b9-0003ff68f5d3",
+      "title": "Consume \"Rework\" Finished Goods",
       "status": "Needs Votes",
       "planned_for": "",
       "votes": 157,
-      "category": "Sales",
-      "area": "Sales and marketing",
-      "created": "2020-06-22",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=e49edc3b-4fb4-ea11-8b71-0003ff68f609",
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2019-09-18",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ccc7fc2b-5ada-e911-b3b9-0003ff68f5d3",
       "feature_id": ""
     },
     {
@@ -1452,18 +1464,6 @@
       "area": "Development",
       "created": "2019-11-07",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=f8da6009-7801-ea11-b862-0003ff68edfa",
-      "feature_id": ""
-    },
-    {
-      "id": "ccc7fc2b-5ada-e911-b3b9-0003ff68f5d3",
-      "title": "Consume \"Rework\" Finished Goods",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 156,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2019-09-18",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ccc7fc2b-5ada-e911-b3b9-0003ff68f5d3",
       "feature_id": ""
     },
     {
@@ -1527,6 +1527,18 @@
       "feature_id": ""
     },
     {
+      "id": "0f3f3e40-10ff-ea11-b5d9-0003ff68a8ae",
+      "title": "Ability to set Saved View as Default View",
+      "status": "Under Review",
+      "planned_for": "",
+      "votes": 153,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2020-09-25",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=0f3f3e40-10ff-ea11-b5d9-0003ff68a8ae",
+      "feature_id": ""
+    },
+    {
       "id": "b5323e4f-ebac-eb11-89ee-0003ff45a9b7",
       "title": "Rename Jobs to Project",
       "status": "Completed",
@@ -1536,18 +1548,6 @@
       "area": "Project management",
       "created": "2021-05-04",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=b5323e4f-ebac-eb11-89ee-0003ff45a9b7",
-      "feature_id": ""
-    },
-    {
-      "id": "0f3f3e40-10ff-ea11-b5d9-0003ff68a8ae",
-      "title": "Ability to set Saved View as Default View",
-      "status": "Under Review",
-      "planned_for": "",
-      "votes": 152,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2020-09-25",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=0f3f3e40-10ff-ea11-b5d9-0003ff68a8ae",
       "feature_id": ""
     },
     {
@@ -1995,6 +1995,18 @@
       "feature_id": ""
     },
     {
+      "id": "8adf11cb-2eab-ea11-8b71-0003ff68c1c4",
+      "title": "Lead-time Offset Needs to take Non-Working Days into Account",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 132,
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2020-06-10",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=8adf11cb-2eab-ea11-8b71-0003ff68c1c4",
+      "feature_id": ""
+    },
+    {
       "id": "df910ad2-7201-ea11-b862-0003ff68edfa",
       "title": "Improve the 'Popout Window' experience + provide right-click support",
       "status": "Under Review",
@@ -2055,18 +2067,6 @@
       "feature_id": ""
     },
     {
-      "id": "8adf11cb-2eab-ea11-8b71-0003ff68c1c4",
-      "title": "Lead-time Offset Needs to take Non-Working Days into Account",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 131,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2020-06-10",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=8adf11cb-2eab-ea11-8b71-0003ff68c1c4",
-      "feature_id": ""
-    },
-    {
       "id": "e794b648-616e-ea11-99e5-0003ff68b7fe",
       "title": "We need a site that describes the new tables and pages that are included in monthly upgrade.",
       "status": "Under Review",
@@ -2091,6 +2091,18 @@
       "feature_id": ""
     },
     {
+      "id": "9cb19ca0-a8f6-ed11-913a-0003ff458c59",
+      "title": "Transfer Order with From Dimension and To Dimension",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 130,
+      "category": "Inventory",
+      "area": "Supply chain management",
+      "created": "2023-05-20",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=9cb19ca0-a8f6-ed11-913a-0003ff458c59",
+      "feature_id": ""
+    },
+    {
       "id": "e0d0a4f9-5467-e911-b047-0003ff68932e",
       "title": "Full powerapp connector",
       "status": "Completed",
@@ -2112,18 +2124,6 @@
       "area": "Financial management",
       "created": "2018-03-21",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=01521825-3e2d-e811-bbd3-0003ff68ba15",
-      "feature_id": ""
-    },
-    {
-      "id": "9cb19ca0-a8f6-ed11-913a-0003ff458c59",
-      "title": "Transfer Order with From Dimension and To Dimension",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 129,
-      "category": "Inventory",
-      "area": "Supply chain management",
-      "created": "2023-05-20",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=9cb19ca0-a8f6-ed11-913a-0003ff458c59",
       "feature_id": ""
     },
     {
@@ -4203,6 +4203,18 @@
       "feature_id": ""
     },
     {
+      "id": "ae4e2579-6c69-ed11-a76e-0003ff45e043",
+      "title": "Allow warehouse receive document for production subcontractor purchase lines",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 81,
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2022-11-21",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ae4e2579-6c69-ed11-a76e-0003ff45e043",
+      "feature_id": ""
+    },
+    {
       "id": "b515c246-801d-ea11-b265-0003ff68f605",
       "title": "Include Record Links (Attachments) in Saas Data Migration",
       "status": "Declined",
@@ -4260,18 +4272,6 @@
       "area": "Development",
       "created": "2022-03-30",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=80cc02a1-0eb0-ec11-826d-0003ff45cee2",
-      "feature_id": ""
-    },
-    {
-      "id": "ae4e2579-6c69-ed11-a76e-0003ff45e043",
-      "title": "Allow warehouse receive document for production subcontractor purchase lines",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 80,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2022-11-21",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ae4e2579-6c69-ed11-a76e-0003ff45e043",
       "feature_id": ""
     },
     {
@@ -4416,6 +4416,18 @@
       "area": "Sales and marketing",
       "created": "2020-02-07",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=9d8891a1-4749-ea11-b698-0003ff68d51b",
+      "feature_id": ""
+    },
+    {
+      "id": "16ba49fc-8bda-f011-ad8e-7c1e52c2b5a3",
+      "title": "Currency revaluation - separate operational and financial fx differences",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 77,
+      "category": "Financial Management",
+      "area": "Financial management",
+      "created": "2025-12-16",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=16ba49fc-8bda-f011-ad8e-7c1e52c2b5a3",
       "feature_id": ""
     },
     {
@@ -4620,18 +4632,6 @@
       "area": "Project management",
       "created": "2019-11-01",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=005c48ea-cafc-e911-b862-0003ff68a102",
-      "feature_id": ""
-    },
-    {
-      "id": "16ba49fc-8bda-f011-ad8e-7c1e52c2b5a3",
-      "title": "Currency revaluation - separate operational and financial fx differences",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 75,
-      "category": "Financial Management",
-      "area": "Financial management",
-      "created": "2025-12-16",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=16ba49fc-8bda-f011-ad8e-7c1e52c2b5a3",
       "feature_id": ""
     },
     {
@@ -5907,6 +5907,18 @@
       "feature_id": ""
     },
     {
+      "id": "323f66f3-ab0c-f111-83da-7c1e52ea455e",
+      "title": "When an item used in a SKU's BOM it should appear in the Where-Used function.",
+      "status": "New",
+      "planned_for": "",
+      "votes": 64,
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2026-02-18",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=323f66f3-ab0c-f111-83da-7c1e52ea455e",
+      "feature_id": ""
+    },
+    {
       "id": "5deccf98-61a6-ea11-8b71-0003ff68c1c4",
       "title": "RE: Attach Documents to Recurring Journal Entries",
       "status": "Needs Votes",
@@ -6000,18 +6012,6 @@
       "area": "Financial management",
       "created": "2023-01-30",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=1acee5ed-78a0-ed11-9ac4-0003ff45e60c",
-      "feature_id": ""
-    },
-    {
-      "id": "323f66f3-ab0c-f111-83da-7c1e52ea455e",
-      "title": "When an item used in a SKU's BOM it should appear in the Where-Used function.",
-      "status": "New",
-      "planned_for": "",
-      "votes": 63,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2026-02-18",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=323f66f3-ab0c-f111-83da-7c1e52ea455e",
       "feature_id": ""
     },
     {
@@ -6171,6 +6171,18 @@
       "feature_id": ""
     },
     {
+      "id": "15f3853c-8f8c-ef11-9442-6045bdbbaa63",
+      "title": "Assign Item Charges to Subcontracted Items",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 62,
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2024-10-17",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=15f3853c-8f8c-ef11-9442-6045bdbbaa63",
+      "feature_id": ""
+    },
+    {
       "id": "2e93c3ba-d99c-e911-80e7-0003ff688f4e",
       "title": "Allow Delegated Admin to set up Dynamics 365 for Sales Integration",
       "status": "Under Review",
@@ -6276,18 +6288,6 @@
       "area": "Unclassified",
       "created": "2019-12-13",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=f28ae37e-001e-ea11-b265-0003ff68bc1f",
-      "feature_id": ""
-    },
-    {
-      "id": "15f3853c-8f8c-ef11-9442-6045bdbbaa63",
-      "title": "Assign Item Charges to Subcontracted Items",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 61,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2024-10-17",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=15f3853c-8f8c-ef11-9442-6045bdbbaa63",
       "feature_id": ""
     },
     {
@@ -6471,6 +6471,18 @@
       "feature_id": ""
     },
     {
+      "id": "a93b912f-ac37-f011-a2da-7c1e52b4c1ef",
+      "title": "Enhancements to Standard Cost Worksheet – Support for Stockkeeping Units",
+      "status": "New",
+      "planned_for": "",
+      "votes": 60,
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2025-05-23",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=a93b912f-ac37-f011-a2da-7c1e52b4c1ef",
+      "feature_id": ""
+    },
+    {
       "id": "b41b3708-4eca-ec11-bea1-0003ff459dd8",
       "title": "Change Item Tracking once inventory is down to zero",
       "status": "Needs Votes",
@@ -6600,18 +6612,6 @@
       "area": "Development",
       "created": "2022-03-08",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=9fbb9a76-1c9f-ec11-826d-0003ff45e043",
-      "feature_id": ""
-    },
-    {
-      "id": "a93b912f-ac37-f011-a2da-7c1e52b4c1ef",
-      "title": "Enhancements to Standard Cost Worksheet – Support for Stockkeeping Units",
-      "status": "New",
-      "planned_for": "",
-      "votes": 59,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2025-05-23",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=a93b912f-ac37-f011-a2da-7c1e52b4c1ef",
       "feature_id": ""
     },
     {
@@ -7731,6 +7731,18 @@
       "feature_id": ""
     },
     {
+      "id": "cc112cb9-f4a1-e911-80e7-0003ff688f4e",
+      "title": "Reservation from Blanket Sales Order",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 52,
+      "category": "Sales",
+      "area": "Sales and marketing",
+      "created": "2019-07-09",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=cc112cb9-f4a1-e911-80e7-0003ff688f4e",
+      "feature_id": ""
+    },
+    {
       "id": "ef837bea-68ad-ea11-8b71-0003ff68c1c1",
       "title": "Add asteriks (*) to PK fields in Intellisence list",
       "status": "Planned",
@@ -7995,18 +8007,6 @@
       "feature_id": ""
     },
     {
-      "id": "cc112cb9-f4a1-e911-80e7-0003ff688f4e",
-      "title": "Reservation from Blanket Sales Order",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 51,
-      "category": "Sales",
-      "area": "Sales and marketing",
-      "created": "2019-07-09",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=cc112cb9-f4a1-e911-80e7-0003ff688f4e",
-      "feature_id": ""
-    },
-    {
       "id": "d1b383a0-6761-ec11-a3ee-0003ff45ec21",
       "title": "Purchase Item Discount Group",
       "status": "Needs Votes",
@@ -8220,6 +8220,18 @@
       "area": "Development",
       "created": "2024-01-18",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=c5488a02-4fb6-ee11-92bd-6045bdaf814b",
+      "feature_id": ""
+    },
+    {
+      "id": "cfba2f10-a111-ed11-b5cf-0003ff45e42e",
+      "title": "Production Unit of Measure",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 50,
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2022-08-01",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=cfba2f10-a111-ed11-b5cf-0003ff45e42e",
       "feature_id": ""
     },
     {
@@ -8460,18 +8472,6 @@
       "area": "Sales and marketing",
       "created": "2019-09-05",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=be4f37f1-d6cf-e911-b083-0003ff68c1d9",
-      "feature_id": ""
-    },
-    {
-      "id": "cfba2f10-a111-ed11-b5cf-0003ff45e42e",
-      "title": "Production Unit of Measure",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 49,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2022-08-01",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=cfba2f10-a111-ed11-b5cf-0003ff45e42e",
       "feature_id": ""
     },
     {
@@ -8835,6 +8835,18 @@
       "feature_id": ""
     },
     {
+      "id": "7a38f176-b856-ee11-a81c-6045bdb6cfe3",
+      "title": "Save filters in Planning Worksheet",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 47,
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2023-09-19",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=7a38f176-b856-ee11-a81c-6045bdb6cfe3",
+      "feature_id": ""
+    },
+    {
       "id": "7b272706-27ff-ef11-a4de-7c1e52b4c1ef",
       "title": "Quick lookup buttons for Change Log entries from master data",
       "status": "New",
@@ -9084,18 +9096,6 @@
       "area": "Project management",
       "created": "2022-05-04",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=6d68d041-95cb-ec11-bea1-0003ff45b1d6",
-      "feature_id": ""
-    },
-    {
-      "id": "7a38f176-b856-ee11-a81c-6045bdb6cfe3",
-      "title": "Save filters in Planning Worksheet",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 46,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2023-09-19",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=7a38f176-b856-ee11-a81c-6045bdb6cfe3",
       "feature_id": ""
     },
     {
@@ -9531,6 +9531,30 @@
       "feature_id": ""
     },
     {
+      "id": "77a4a462-472e-f011-9d48-7c1e52960760",
+      "title": "Deliver multiple version of a product to Appsource in parallel",
+      "status": "New",
+      "planned_for": "",
+      "votes": 44,
+      "category": "Development",
+      "area": "Development",
+      "created": "2025-05-11",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=77a4a462-472e-f011-9d48-7c1e52960760",
+      "feature_id": ""
+    },
+    {
+      "id": "795df832-eefa-ee11-a73c-6045bdb93e93",
+      "title": "Create accrual for subcontracting purchase orders while receiving",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 44,
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2024-04-15",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=795df832-eefa-ee11-a73c-6045bdb93e93",
+      "feature_id": ""
+    },
+    {
       "id": "95c2e41e-050b-f011-a4de-6045bdb53877",
       "title": "Ability to change the extension installation time-out of an hour to 2 hours or more - Feature Request",
       "status": "Needs Votes",
@@ -9816,18 +9840,6 @@
       "area": "Financial management",
       "created": "2018-11-13",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=642cf998-f5e6-e811-a140-0003ff68bbb7",
-      "feature_id": ""
-    },
-    {
-      "id": "77a4a462-472e-f011-9d48-7c1e52960760",
-      "title": "Deliver multiple version of a product to Appsource in parallel",
-      "status": "New",
-      "planned_for": "",
-      "votes": 43,
-      "category": "Development",
-      "area": "Development",
-      "created": "2025-05-11",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=77a4a462-472e-f011-9d48-7c1e52960760",
       "feature_id": ""
     },
     {
@@ -10527,6 +10539,18 @@
       "feature_id": ""
     },
     {
+      "id": "904ae6fc-22f3-e811-a140-0003ff689eb8",
+      "title": "Dark Theme",
+      "status": "Declined",
+      "planned_for": "",
+      "votes": 41,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2018-11-28",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=904ae6fc-22f3-e811-a140-0003ff689eb8",
+      "feature_id": ""
+    },
+    {
       "id": "959d5444-2114-ef11-9899-000d3ae29eff",
       "title": "report 5754 \"Create Pick\" with Create Pick Parameters as Initialize",
       "status": "Needs Votes",
@@ -10827,6 +10851,18 @@
       "feature_id": ""
     },
     {
+      "id": "4ff72e27-c1a6-ef11-95f5-0022485288a6",
+      "title": "G/L Budgets should save the filters on Exit so that you are not starting over every time you open the Budget.",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 40,
+      "category": "Financial Management",
+      "area": "Financial management",
+      "created": "2024-11-19",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=4ff72e27-c1a6-ef11-95f5-0022485288a6",
+      "feature_id": ""
+    },
+    {
       "id": "527d5dff-48c4-f011-aa43-7c1e52e939df",
       "title": "More events in the UnApply procedure in \"Item Jnl.-Post Line\" codeunit",
       "status": "New",
@@ -10920,18 +10956,6 @@
       "area": "Development",
       "created": "2023-11-09",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=8e2a7975-e87e-ee11-a81c-6045bd8043ad",
-      "feature_id": ""
-    },
-    {
-      "id": "904ae6fc-22f3-e811-a140-0003ff689eb8",
-      "title": "Dark Theme",
-      "status": "Declined",
-      "planned_for": "",
-      "votes": 40,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2018-11-28",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=904ae6fc-22f3-e811-a140-0003ff689eb8",
       "feature_id": ""
     },
     {
@@ -11232,18 +11256,6 @@
       "area": "Financial management",
       "created": "2020-02-25",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=48191a77-e657-ea11-b698-0003ff68c3bb",
-      "feature_id": ""
-    },
-    {
-      "id": "4ff72e27-c1a6-ef11-95f5-0022485288a6",
-      "title": "G/L Budgets should save the filters on Exit so that you are not starting over every time you open the Budget.",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 39,
-      "category": "Financial Management",
-      "area": "Financial management",
-      "created": "2024-11-19",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=4ff72e27-c1a6-ef11-95f5-0022485288a6",
       "feature_id": ""
     },
     {
@@ -11979,6 +11991,18 @@
       "feature_id": ""
     },
     {
+      "id": "7b7af43f-d1e4-f011-92b8-7c1e52cb0102",
+      "title": "Improve Capacity Ledger Entries with clear unit display",
+      "status": "New",
+      "planned_for": "",
+      "votes": 37,
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2025-12-29",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=7b7af43f-d1e4-f011-92b8-7c1e52cb0102",
+      "feature_id": ""
+    },
+    {
       "id": "7ea9a29e-bac9-eb11-ba5e-0003ff4582f3",
       "title": "Customer/Vendor with VAT No. that is different than his own country-/regioncode",
       "status": "Declined",
@@ -12012,6 +12036,18 @@
       "area": "Development",
       "created": "2019-04-12",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=88bb5571-fc5c-e911-b047-0003ff68daaf",
+      "feature_id": ""
+    },
+    {
+      "id": "9402e200-a6e5-e911-b3b9-0003ff68a105",
+      "title": "Set permissions on page- and table extensions",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 37,
+      "category": "Development",
+      "area": "Development",
+      "created": "2019-10-03",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=9402e200-a6e5-e911-b3b9-0003ff68a105",
       "feature_id": ""
     },
     {
@@ -12375,18 +12411,6 @@
       "feature_id": ""
     },
     {
-      "id": "7b7af43f-d1e4-f011-92b8-7c1e52cb0102",
-      "title": "Improve Capacity Ledger Entries with clear unit display",
-      "status": "New",
-      "planned_for": "",
-      "votes": 36,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2025-12-29",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=7b7af43f-d1e4-f011-92b8-7c1e52cb0102",
-      "feature_id": ""
-    },
-    {
       "id": "81a74662-b5d8-e911-b3b9-0003ff68f5d3",
       "title": "Release orders to picking",
       "status": "Needs Votes",
@@ -12420,18 +12444,6 @@
       "area": "Project management",
       "created": "2019-09-06",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=8d7507d6-7cd0-e911-b083-0003ff68ac6b",
-      "feature_id": ""
-    },
-    {
-      "id": "9402e200-a6e5-e911-b3b9-0003ff68a105",
-      "title": "Set permissions on page- and table extensions",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 36,
-      "category": "Development",
-      "area": "Development",
-      "created": "2019-10-03",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=9402e200-a6e5-e911-b3b9-0003ff68a105",
       "feature_id": ""
     },
     {
@@ -12480,6 +12492,18 @@
       "area": "Development",
       "created": "2020-09-22",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=a0815d3c-6efc-ea11-b5d9-0003ff68a10a",
+      "feature_id": ""
+    },
+    {
+      "id": "ae3851cf-b2ca-f011-ad8e-7c1e52f16ed2",
+      "title": "Item Low Level Code calculation for Production BOM associated to a SKU",
+      "status": "New",
+      "planned_for": "",
+      "votes": 36,
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2025-11-26",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ae3851cf-b2ca-f011-ad8e-7c1e52f16ed2",
       "feature_id": ""
     },
     {
@@ -12900,18 +12924,6 @@
       "area": "Unclassified",
       "created": "2020-10-15",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=a70bc5c0-e10e-eb11-b5d9-0003ff68ded8",
-      "feature_id": ""
-    },
-    {
-      "id": "ae3851cf-b2ca-f011-ad8e-7c1e52f16ed2",
-      "title": "Item Low Level Code calculation for Production BOM associated to a SKU",
-      "status": "New",
-      "planned_for": "",
-      "votes": 35,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2025-11-26",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ae3851cf-b2ca-f011-ad8e-7c1e52f16ed2",
       "feature_id": ""
     },
     {
@@ -13743,18 +13755,6 @@
       "feature_id": ""
     },
     {
-      "id": "795df832-eefa-ee11-a73c-6045bdb93e93",
-      "title": "Create accrual for subcontracting purchase orders while receiving",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 33,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2024-04-15",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=795df832-eefa-ee11-a73c-6045bdb93e93",
-      "feature_id": ""
-    },
-    {
       "id": "7d051c78-9f72-ea11-99e5-0003ff689747",
       "title": "Aged Accounts Receivable/Payable reports in Foreign Currency",
       "status": "Needs Votes",
@@ -14235,6 +14235,18 @@
       "feature_id": ""
     },
     {
+      "id": "85fee512-fc10-ef11-989a-000d3a7afa6b",
+      "title": "Don't loss of item tracking when reservations are canceled through order planning",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 32,
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2024-05-13",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=85fee512-fc10-ef11-989a-000d3a7afa6b",
+      "feature_id": ""
+    },
+    {
       "id": "90307ab9-df8d-e911-80e7-0003ff689ebe",
       "title": "Combined Calculate Work Center & Machine Center",
       "status": "Needs Votes",
@@ -14631,6 +14643,18 @@
       "feature_id": ""
     },
     {
+      "id": "688fcf1e-ad8a-ee11-a81c-000d3a7aa8ae",
+      "title": "SKU Planning Factbox",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 31,
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2023-11-24",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=688fcf1e-ad8a-ee11-a81c-000d3a7aa8ae",
+      "feature_id": ""
+    },
+    {
       "id": "6b61cda5-b710-f011-a4dd-6045bdbef22b",
       "title": "Continue supporting BCContainerHelper for local development",
       "status": "Needs Votes",
@@ -14700,18 +14724,6 @@
       "area": "Reporting and data analysis",
       "created": "2021-01-27",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=826b901c-aa60-eb11-8fed-0003ff45bb2c",
-      "feature_id": ""
-    },
-    {
-      "id": "85fee512-fc10-ef11-989a-000d3a7afa6b",
-      "title": "Don't loss of item tracking when reservations are canceled through order planning",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 31,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2024-05-13",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=85fee512-fc10-ef11-989a-000d3a7afa6b",
       "feature_id": ""
     },
     {
@@ -15168,18 +15180,6 @@
       "area": "Microsoft 365 and Power Platform",
       "created": "2020-04-24",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=6816343d-0c86-ea11-99e5-0003ff68bc1b",
-      "feature_id": ""
-    },
-    {
-      "id": "688fcf1e-ad8a-ee11-a81c-000d3a7aa8ae",
-      "title": "SKU Planning Factbox",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 30,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2023-11-24",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=688fcf1e-ad8a-ee11-a81c-000d3a7aa8ae",
       "feature_id": ""
     },
     {
@@ -15987,6 +15987,18 @@
       "feature_id": ""
     },
     {
+      "id": "994bc92e-a752-f011-95f3-6045bdbbf440",
+      "title": "Allow Planning Worksheet to reschedule production orders with lots assigned",
+      "status": "New",
+      "planned_for": "",
+      "votes": 29,
+      "category": "Manufacturing",
+      "area": "Manufacturing",
+      "created": "2025-06-26",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=994bc92e-a752-f011-95f3-6045bdbbf440",
+      "feature_id": ""
+    },
+    {
       "id": "9e103de9-07ff-ea11-b5d9-0003ff68c1de",
       "title": "Limit which job task lines specific employees / groups of employees can select",
       "status": "Needs Votes",
@@ -16611,18 +16623,6 @@
       "feature_id": ""
     },
     {
-      "id": "994bc92e-a752-f011-95f3-6045bdbbf440",
-      "title": "Allow Planning Worksheet to reschedule production orders with lots assigned",
-      "status": "New",
-      "planned_for": "",
-      "votes": 28,
-      "category": "Manufacturing",
-      "area": "Manufacturing",
-      "created": "2025-06-26",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=994bc92e-a752-f011-95f3-6045bdbbf440",
-      "feature_id": ""
-    },
-    {
       "id": "9a6a7de8-1dde-ef11-95f5-7c1e52cd49bc",
       "title": "Assembly BOM in Stockkeeping Units",
       "status": "Needs Votes",
@@ -16692,6 +16692,18 @@
       "area": "Financial management",
       "created": "2020-02-07",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=bd1310c4-c249-ea11-b698-0003ff68ac7e",
+      "feature_id": ""
+    },
+    {
+      "id": "c3522bfc-45e5-ef11-b542-7c1e52ae1fd2",
+      "title": "VAT XML Upload",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 28,
+      "category": "Geographies and Localization",
+      "area": "Country and regional",
+      "created": "2025-02-07",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=c3522bfc-45e5-ef11-b542-7c1e52ae1fd2",
       "feature_id": ""
     },
     {
@@ -17304,18 +17316,6 @@
       "area": "Financial management",
       "created": "2023-09-06",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=c22f30a5-9e4c-ee11-a81c-6045bdb8d1f6",
-      "feature_id": ""
-    },
-    {
-      "id": "c3522bfc-45e5-ef11-b542-7c1e52ae1fd2",
-      "title": "VAT XML Upload",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 27,
-      "category": "Geographies and Localization",
-      "area": "Country and regional",
-      "created": "2025-02-07",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=c3522bfc-45e5-ef11-b542-7c1e52ae1fd2",
       "feature_id": ""
     },
     {
@@ -19323,6 +19323,18 @@
       "feature_id": ""
     },
     {
+      "id": "81ee4f0d-6c57-ec11-a3ee-0003ff45b158",
+      "title": "Dark Mode / Theming",
+      "status": "New",
+      "planned_for": "",
+      "votes": 24,
+      "category": "Office Integration",
+      "area": "Microsoft 365 and Power Platform",
+      "created": "2021-12-07",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=81ee4f0d-6c57-ec11-a3ee-0003ff45b158",
+      "feature_id": ""
+    },
+    {
       "id": "869d016e-e5fe-e911-b862-0003ff68edfa",
       "title": "Tax Audit / Job Queue",
       "status": "Completed",
@@ -20184,18 +20196,6 @@
       "area": "Governance and administration",
       "created": "2021-01-22",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=80beb0e6-c75c-eb11-8fed-0003ff68ec39",
-      "feature_id": ""
-    },
-    {
-      "id": "81ee4f0d-6c57-ec11-a3ee-0003ff45b158",
-      "title": "Dark Mode / Theming",
-      "status": "New",
-      "planned_for": "",
-      "votes": 23,
-      "category": "Office Integration",
-      "area": "Microsoft 365 and Power Platform",
-      "created": "2021-12-07",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=81ee4f0d-6c57-ec11-a3ee-0003ff45b158",
       "feature_id": ""
     },
     {
@@ -22119,6 +22119,18 @@
       "feature_id": ""
     },
     {
+      "id": "b36c4102-97c9-ee11-92bd-6045bdb614a3",
+      "title": "Custom email subjects for sending different documents from within Dynamics 365 Business Central",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 21,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2024-02-12",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=b36c4102-97c9-ee11-92bd-6045bdb614a3",
+      "feature_id": ""
+    },
+    {
       "id": "b94dadcf-ea80-ea11-99e6-0003ff68d52a",
       "title": "Export/Send Posted Sales Invoice to Excel",
       "status": "Needs Votes",
@@ -23427,18 +23439,6 @@
       "feature_id": ""
     },
     {
-      "id": "b36c4102-97c9-ee11-92bd-6045bdb614a3",
-      "title": "Custom email subjects for sending different documents from within Dynamics 365 Business Central",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 20,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2024-02-12",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=b36c4102-97c9-ee11-92bd-6045bdb614a3",
-      "feature_id": ""
-    },
-    {
       "id": "b407a5ce-94eb-eb11-ba5e-0003ff45af84",
       "title": "Delete Italian specific pages for subcontracting",
       "status": "Needs Votes",
@@ -24216,6 +24216,18 @@
       "area": "Development",
       "created": "2020-10-21",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=7b4849dd-dd13-eb11-8441-0003ff68a0b0",
+      "feature_id": ""
+    },
+    {
+      "id": "7c4e5ac2-acd6-ec11-bea1-0003ff45a9d8",
+      "title": "Variables in document name & subject when send by email",
+      "status": "New",
+      "planned_for": "",
+      "votes": 19,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2022-05-18",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=7c4e5ac2-acd6-ec11-bea1-0003ff45a9d8",
       "feature_id": ""
     },
     {
@@ -25659,18 +25671,6 @@
       "feature_id": ""
     },
     {
-      "id": "7c4e5ac2-acd6-ec11-bea1-0003ff45a9d8",
-      "title": "Variables in document name & subject when send by email",
-      "status": "New",
-      "planned_for": "",
-      "votes": 18,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2022-05-18",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=7c4e5ac2-acd6-ec11-bea1-0003ff45a9d8",
-      "feature_id": ""
-    },
-    {
       "id": "817cf149-033c-e711-80c0-00155d4616d6",
       "title": "Need ability to Import Dimension Values",
       "status": "Completed",
@@ -26991,6 +26991,18 @@
       "feature_id": ""
     },
     {
+      "id": "6a03b407-2512-ef11-9899-000d3ae29eff",
+      "title": "Default Filter",
+      "status": "Declined",
+      "planned_for": "",
+      "votes": 17,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2024-05-14",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=6a03b407-2512-ef11-9899-000d3ae29eff",
+      "feature_id": ""
+    },
+    {
       "id": "6a0815a1-ee97-ed11-a76e-0003ff45e08a",
       "title": "Re-introduce the Ctrl+E shortcut to export in Excel",
       "status": "Needs Votes",
@@ -28035,6 +28047,18 @@
       "feature_id": ""
     },
     {
+      "id": "1a714aad-eaef-f011-92b8-7c1e529b655c",
+      "title": "Option to disable or cap injected correlation-context header for outbound HttpClient requests",
+      "status": "New",
+      "planned_for": "",
+      "votes": 16,
+      "category": "Development",
+      "area": "Development",
+      "created": "2026-01-12",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=1a714aad-eaef-f011-92b8-7c1e529b655c",
+      "feature_id": ""
+    },
+    {
       "id": "1c89b17e-89f2-ee11-a73d-6045bdb71da1",
       "title": "Operation Description in the Spanish SII should work in a different way.",
       "status": "Needs Votes",
@@ -28608,18 +28632,6 @@
       "area": "Development",
       "created": "2019-10-31",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=69f4e7b8-bffb-e911-b863-0003ff68c1c1",
-      "feature_id": ""
-    },
-    {
-      "id": "6a03b407-2512-ef11-9899-000d3ae29eff",
-      "title": "Default Filter",
-      "status": "Declined",
-      "planned_for": "",
-      "votes": 16,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2024-05-14",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=6a03b407-2512-ef11-9899-000d3ae29eff",
       "feature_id": ""
     },
     {
@@ -29763,18 +29775,6 @@
       "feature_id": ""
     },
     {
-      "id": "1a714aad-eaef-f011-92b8-7c1e529b655c",
-      "title": "Option to disable or cap injected correlation-context header for outbound HttpClient requests",
-      "status": "New",
-      "planned_for": "",
-      "votes": 15,
-      "category": "Development",
-      "area": "Development",
-      "created": "2026-01-12",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=1a714aad-eaef-f011-92b8-7c1e529b655c",
-      "feature_id": ""
-    },
-    {
       "id": "1bb6aae2-d6af-f011-aa43-6045bdaf6902",
       "title": "Table extension visible in “Table Information”",
       "status": "New",
@@ -30264,6 +30264,18 @@
       "area": "Financial management",
       "created": "2024-05-30",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=649da2eb-691e-ef11-9899-000d3a7b8f3a",
+      "feature_id": ""
+    },
+    {
+      "id": "66618ff1-4964-ea11-b698-0003ff6887d1",
+      "title": "Work Type code Description to be copied to Description of document lines",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 15,
+      "category": "Project Management",
+      "area": "Project management",
+      "created": "2020-03-12",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=66618ff1-4964-ea11-b698-0003ff6887d1",
       "feature_id": ""
     },
     {
@@ -32235,6 +32247,18 @@
       "feature_id": ""
     },
     {
+      "id": "50325c54-44a3-ef11-95f5-000d3a04161c",
+      "title": "Job Queue Entries - Managing Permissions for Restarting & Changing",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 14,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2024-11-15",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=50325c54-44a3-ef11-95f5-000d3a04161c",
+      "feature_id": ""
+    },
+    {
       "id": "508b2e8d-051a-ee11-913b-0003ff4588ed",
       "title": "View marked only records",
       "status": "Needs Votes",
@@ -32448,18 +32472,6 @@
       "area": "Development",
       "created": "2022-09-29",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=634b1faf-e13f-ed11-97b0-0003ff459fbb",
-      "feature_id": ""
-    },
-    {
-      "id": "66618ff1-4964-ea11-b698-0003ff6887d1",
-      "title": "Work Type code Description to be copied to Description of document lines",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 14,
-      "category": "Project Management",
-      "area": "Project management",
-      "created": "2020-03-12",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=66618ff1-4964-ea11-b698-0003ff6887d1",
       "feature_id": ""
     },
     {
@@ -33927,6 +33939,18 @@
       "feature_id": ""
     },
     {
+      "id": "1b16617b-9377-eb11-8fed-0003ff4582f9",
+      "title": "Voiding an Export File (Electronic Payment) on the Payment Journal before Generate",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 13,
+      "category": "Financial Management",
+      "area": "Financial management",
+      "created": "2021-02-25",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=1b16617b-9377-eb11-8fed-0003ff4582f9",
+      "feature_id": ""
+    },
+    {
       "id": "1be49fd4-26a3-e911-80e7-0003ff68f1d6",
       "title": "Update Now Button",
       "status": "Under Review",
@@ -34356,18 +34380,6 @@
       "area": "Reporting and data analysis",
       "created": "2020-02-26",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=4f2d2991-7858-ea11-b698-0003ff68aec0",
-      "feature_id": ""
-    },
-    {
-      "id": "50325c54-44a3-ef11-95f5-000d3a04161c",
-      "title": "Job Queue Entries - Managing Permissions for Restarting & Changing",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 13,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2024-11-15",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=50325c54-44a3-ef11-95f5-000d3a04161c",
       "feature_id": ""
     },
     {
@@ -35004,6 +35016,18 @@
       "area": "Unclassified",
       "created": "2022-01-21",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=a4c1fffc-bc7a-ec11-b820-0003ff45a686",
+      "feature_id": ""
+    },
+    {
+      "id": "a6094a8e-4db6-ee11-92bd-6045bdaf814b",
+      "title": "Payment Journal Default Bank Payment Type",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 13,
+      "category": "Purchasing",
+      "area": "Supply chain management",
+      "created": "2024-01-18",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=a6094a8e-4db6-ee11-92bd-6045bdaf814b",
       "feature_id": ""
     },
     {
@@ -35907,18 +35931,6 @@
       "feature_id": ""
     },
     {
-      "id": "1b16617b-9377-eb11-8fed-0003ff4582f9",
-      "title": "Voiding an Export File (Electronic Payment) on the Payment Journal before Generate",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 12,
-      "category": "Financial Management",
-      "area": "Financial management",
-      "created": "2021-02-25",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=1b16617b-9377-eb11-8fed-0003ff4582f9",
-      "feature_id": ""
-    },
-    {
       "id": "1b20e776-5788-e911-80e7-0003ff68897c",
       "title": "Leave salesperson code as is when inputting the customer numer",
       "status": "Needs Votes",
@@ -36552,6 +36564,18 @@
       "area": "Development",
       "created": "2025-01-31",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=56af3779-b3df-ef11-95f5-7c1e52a78ce7",
+      "feature_id": ""
+    },
+    {
+      "id": "5785eec5-2158-e911-b047-0003ff689162",
+      "title": "Save Filter as View",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 12,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2019-04-06",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=5785eec5-2158-e911-b047-0003ff689162",
       "feature_id": ""
     },
     {
@@ -37224,18 +37248,6 @@
       "area": "Microsoft 365 and Power Platform",
       "created": "2024-11-02",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=a169fd21-0e99-ef11-95f5-6045bdc01d6d",
-      "feature_id": ""
-    },
-    {
-      "id": "a6094a8e-4db6-ee11-92bd-6045bdaf814b",
-      "title": "Payment Journal Default Bank Payment Type",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 12,
-      "category": "Purchasing",
-      "area": "Supply chain management",
-      "created": "2024-01-18",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=a6094a8e-4db6-ee11-92bd-6045bdaf814b",
       "feature_id": ""
     },
     {
@@ -38931,18 +38943,6 @@
       "feature_id": ""
     },
     {
-      "id": "5785eec5-2158-e911-b047-0003ff689162",
-      "title": "Save Filter as View",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 11,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2019-04-06",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=5785eec5-2158-e911-b047-0003ff689162",
-      "feature_id": ""
-    },
-    {
       "id": "5882ff49-18b6-ee11-92bd-6045bdaf814b",
       "title": "Add User feedback option for ToolTips",
       "status": "Needs Votes",
@@ -39648,6 +39648,18 @@
       "area": "Development",
       "created": "2022-09-27",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=99d6ebcd-0d3e-ed11-97b0-0003ff45e08c",
+      "feature_id": ""
+    },
+    {
+      "id": "9a2810e1-2bc2-e911-b083-0003ff689d13",
+      "title": "Job Title field length",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 11,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2019-08-19",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=9a2810e1-2bc2-e911-b083-0003ff689d13",
       "feature_id": ""
     },
     {
@@ -42399,18 +42411,6 @@
       "feature_id": ""
     },
     {
-      "id": "9a2810e1-2bc2-e911-b083-0003ff689d13",
-      "title": "Job Title field length",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 10,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2019-08-19",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=9a2810e1-2bc2-e911-b083-0003ff689d13",
-      "feature_id": ""
-    },
-    {
       "id": "9a9e576d-6fab-e811-b96f-0003ff6887a0",
       "title": "German Translation of Delivery Reminder is wrong",
       "status": "Completed",
@@ -42828,6 +42828,18 @@
       "area": "Supply chain management",
       "created": "2020-04-28",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=c5e3e0c1-7789-ea11-99e5-0003ff68a4b4",
+      "feature_id": ""
+    },
+    {
+      "id": "c7376504-ebe8-ef11-a4de-7c1e52b9f07c",
+      "title": "(CANADA) Rounding should take place before posting to avoid discrepancies in payments caused by invoice changes post-posting",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 10,
+      "category": "Sales",
+      "area": "Sales and marketing",
+      "created": "2025-02-12",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=c7376504-ebe8-ef11-a4de-7c1e52b9f07c",
       "feature_id": ""
     },
     {
