@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29",
+ "generated_at": "2026-11-30",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -67,6 +67,14 @@
   {
    "source": "yzhums",
    "kind": "blog",
+   "title": "Dynamics 365 Business Central Blog Series: Configuration Packages",
+   "url": "https://yzhums.com/77109/",
+   "published": "2026-11-30",
+   "summary": "A collection of articles about Configuration Packages in Dynamics 365 Business Central. Articles in this series: How to Export and Import Data (Using Configuration Packages) How to Export and Import Data (Using Configuration Packages) Microsoft Dynamics 365 Business Central: How to Export and Import Data (Using Configuration Packages) Hi Readers.Today I want to discuss the feature that will always"
+  },
+  {
+   "source": "yzhums",
+   "kind": "blog",
    "title": "Dynamics 365 Business Central: How to pad a string to a specified length with a character (GetPaddedString)",
    "url": "https://yzhums.com/77663/",
    "published": "2026-11-26",
@@ -79,14 +87,6 @@
    "url": "https://yzhums.com/75960/",
    "published": "2026-11-25",
    "summary": "Hi, Readers. Today I would like to share another simple but useful feature in Business Central, how to clear all Customized Pages for a Profile (Role). As you might know, administrators can customize pages for a specific profile in Business Central. These customizations apply to users who are assigned to that profile. For example, administrators can hide, move, or add fields and actions to pages b"
-  },
-  {
-   "source": "yzhums",
-   "kind": "blog",
-   "title": "Business Central 2026 release wave 2 (BC29): New API Overview page to view all available APIs (Discover APIs with the API Overview page)",
-   "url": "https://yzhums.com/77607/",
-   "published": "2026-11-24",
-   "summary": "Hi, Readers. Today I would like to share a new feature in Business Central that makes it much easier to view all available APIs in the current environment. A few years ago, I shared a simple way to view the list of all APIs in Business Central using the Page Metadata virtual table . More details: Dynamics 365 Business Central: A simple way to view the list of all APIs At that time, we could open t"
   }
  ],
  "links": {
