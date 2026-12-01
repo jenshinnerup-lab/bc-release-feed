@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30",
+ "generated_at": "2026-12-01",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -67,26 +67,26 @@
   {
    "source": "yzhums",
    "kind": "blog",
+   "title": "Dynamics 365 Business Central: How to add a new menu to the Role Center",
+   "url": "https://yzhums.com/12967/",
+   "published": "2026-12-01",
+   "summary": "Hi, Readers. Today I would like to share another mini tip about Business Central, How to add a new menu to the Role Center. As you might know, the Role Center is the user’s main entry point in Business Central. Depending on the role, there are several menus in the navigation area that provide quick access to frequently used pages. For example: Business Manager But what if we want to add a new menu"
+  },
+  {
+   "source": "hougaard",
+   "kind": "youtube",
+   "title": "How I reduced my on-prem pipeline from 138 to 17 builds of Business Central",
+   "url": "https://www.youtube.com/watch?v=gGgIx5EOXTE",
+   "published": "2026-11-30",
+   "summary": "Find more information at my blog https://www.hougaard.com or follow me on https://bsky.app/profile/hougaard.bsky.social Source code can be found here: https://github.com/hougaard/Youtube-Video-Sources"
+  },
+  {
+   "source": "yzhums",
+   "kind": "blog",
    "title": "Dynamics 365 Business Central Blog Series: Configuration Packages",
    "url": "https://yzhums.com/77109/",
    "published": "2026-11-30",
    "summary": "A collection of articles about Configuration Packages in Dynamics 365 Business Central. Articles in this series: How to Export and Import Data (Using Configuration Packages) How to Export and Import Data (Using Configuration Packages) Microsoft Dynamics 365 Business Central: How to Export and Import Data (Using Configuration Packages) Hi Readers.Today I want to discuss the feature that will always"
-  },
-  {
-   "source": "yzhums",
-   "kind": "blog",
-   "title": "Dynamics 365 Business Central: How to pad a string to a specified length with a character (GetPaddedString)",
-   "url": "https://yzhums.com/77663/",
-   "published": "2026-11-26",
-   "summary": "Hi, Readers. Today I would like to share another mini tip about Business Central. When developing in AL, sometimes we may need to fill a string with a specific character until it reaches a specified length. For example: 1. TEST -> TESTAAAAAA 2. TEST -> ***TEST Of course, we can write this logic ourselves, but there is already a very simple method in the standard codeunit 47 StringConversionManagem"
-  },
-  {
-   "source": "yzhums",
-   "kind": "blog",
-   "title": "Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)",
-   "url": "https://yzhums.com/75960/",
-   "published": "2026-11-25",
-   "summary": "Hi, Readers. Today I would like to share another simple but useful feature in Business Central, how to clear all Customized Pages for a Profile (Role). As you might know, administrators can customize pages for a specific profile in Business Central. These customizations apply to users who are assigned to that profile. For example, administrators can hide, move, or add fields and actions to pages b"
   }
  ],
  "links": {
