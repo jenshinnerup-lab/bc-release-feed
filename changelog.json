@@ -1,7 +1,150 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "source": "Changes between daily builds of this feed. Titles and links are Microsoft's.",
   "entries": [
+    {
+      "id": "dffb36ff09c5bdf9c125",
+      "date": "2026-12-03",
+      "change": "new",
+      "item_type": "hotfix",
+      "item_id": "dynalogic-bdw-18864",
+      "version": "2026.1.0.256",
+      "title": "Field validation message changes are saved",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "da1fd2a973511927bf80",
+      "date": "2026-12-03",
+      "change": "new",
+      "item_type": "hotfix",
+      "item_id": "dynalogic-bdw-18831",
+      "version": "2026.1.0.256",
+      "title": "All external systems available in user configuration",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "da44890d229b2bfae272",
+      "date": "2026-12-03",
+      "change": "new",
+      "item_type": "hotfix",
+      "item_id": "dynalogic-bdw-18824",
+      "version": "2026.1.0.256",
+      "title": "Full attachment file names in the email viewer",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "b08d6d0101014131402b",
+      "date": "2026-12-03",
+      "change": "new",
+      "item_type": "hotfix",
+      "item_id": "dynalogic-bdw-18767",
+      "version": "2026.1.0.256",
+      "title": "No more duplicate uploads during drag and drop",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "110e9cb4a9b5e9c1fc5b",
+      "date": "2026-12-03",
+      "change": "new",
+      "item_type": "hotfix",
+      "item_id": "dynalogic-bdw-18666",
+      "version": "2026.1.0.256",
+      "title": "Outlook permission prompt when dragging an attachment first",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "f41df4068490fbfc7f2f",
+      "date": "2026-12-03",
+      "change": "new",
+      "item_type": "feature",
+      "item_id": "dynalogic-bdw-18700",
+      "version": "2026.1.0.256",
+      "title": "MCP Server - Manually register MCP clients",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "39556ff3f056566c0e24",
+      "date": "2026-12-03",
+      "change": "new",
+      "item_type": "feature",
+      "item_id": "dynalogic-bdw-18684",
+      "version": "2026.1.0.256",
+      "title": "User experience improvements",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "67a4703756f82566edec",
+      "date": "2026-12-03",
+      "change": "new",
+      "item_type": "feature",
+      "item_id": "dynalogic-bdw-18639",
+      "version": "2026.1.0.256",
+      "title": "Preferences renamed to My Profile",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "aa37db8a01a6cdf3b86d",
+      "date": "2026-12-03",
+      "change": "new",
+      "item_type": "feature",
+      "item_id": "dynalogic-bdw-17839",
+      "version": "2026.1.0.256",
+      "title": "MCP Server - Agent document feeds",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "5d3abb68366f2e2d8e51",
+      "date": "2026-12-03",
+      "change": "new",
+      "item_type": "feature",
+      "item_id": "dynalogic-bdw-17835",
+      "version": "2026.1.0.256",
+      "title": "MCP Server - Tool call history",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "eec8750fd925df4f781f",
+      "date": "2026-12-03",
+      "change": "new",
+      "item_type": "feature",
+      "item_id": "dynalogic-bdw-17833",
+      "version": "2026.1.0.256",
+      "title": "MCP Server - Active connections overview",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "60a013f3b5b1073be014",
+      "date": "2026-12-03",
+      "change": "new",
+      "item_type": "feature",
+      "item_id": "dynalogic-bdw-17806",
+      "version": "2026.1.0.256",
+      "title": "MCP Server - Access text in documents",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "26ed1ed3481f04b795b7",
+      "date": "2026-12-03",
+      "change": "new",
+      "item_type": "feature",
+      "item_id": "dynalogic-bdw-17126",
+      "version": "2026.1.0.256",
+      "title": "Signed context for external integrations",
+      "old": "",
+      "new": ""
+    },
     {
       "id": "8d9c1a488c5b20e4af23",
       "date": "2026-12-02",

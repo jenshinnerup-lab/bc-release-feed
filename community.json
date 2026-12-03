@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02",
+ "generated_at": "2026-12-03",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -67,6 +67,14 @@
   {
    "source": "yzhums",
    "kind": "blog",
+   "title": "Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)",
+   "url": "https://yzhums.com/77758/",
+   "published": "2026-12-03",
+   "summary": "Hi, Readers. Dynamics 365 Business Central 2026 wave 2 (BC29) is generally available. More details: General Availability: Dynamics 365 Business Central 2026 release wave 2 (BC29) . I will continue to test and share some new features that I hope will be helpful. In this post, I would like to talk about Autofill – Auto paste . This was introduced in a YouTube Short published by Microsoft yesterday ("
+  },
+  {
+   "source": "yzhums",
+   "kind": "blog",
    "title": "Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)",
    "url": "https://yzhums.com/77717/",
    "published": "2026-12-02",
@@ -79,14 +87,6 @@
    "url": "https://yzhums.com/12967/",
    "published": "2026-12-01",
    "summary": "Hi, Readers. Today I would like to share another mini tip about Business Central, How to add a new menu to the Role Center. As you might know, the Role Center is the user’s main entry point in Business Central. Depending on the role, there are several menus in the navigation area that provide quick access to frequently used pages. For example: Business Manager But what if we want to add a new menu"
-  },
-  {
-   "source": "hougaard",
-   "kind": "youtube",
-   "title": "How I reduced my on-prem pipeline from 138 to 17 builds of Business Central",
-   "url": "https://www.youtube.com/watch?v=gGgIx5EOXTE",
-   "published": "2026-11-30",
-   "summary": "Find more information at my blog https://www.hougaard.com or follow me on https://bsky.app/profile/hougaard.bsky.social Source code can be found here: https://github.com/hougaard/Youtube-Video-Sources"
   }
  ],
  "links": {
