@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03",
+ "generated_at": "2026-12-04",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -67,26 +67,26 @@
   {
    "source": "yzhums",
    "kind": "blog",
+   "title": "Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in",
+   "url": "https://yzhums.com/75704/",
+   "published": "2026-12-04",
+   "summary": "Hi, Readers. Today, I would like to briefly talk about how to build a Custom Tree Navigation Menu with Control Add-in. While Business Central offers powerful Role Centers and search capabilities, some business scenarios require a clean, consolidated tree menu where users can quickly access pages, reports, and data lists with custom grouping and icons. In this post, we will build a lightweight Tree"
+  },
+  {
+   "source": "demiliani",
+   "kind": "blog",
+   "title": "Copilot Quota and AI consumption in Business Central.",
+   "url": "https://demiliani.com/2026/12/03/copilot-quota-and-ai-consumption-in-business-central/",
+   "published": "2026-12-03",
+   "summary": "Agents and a growing set of AI features in Business Central are no longer free to run without limits. They are billed in Copilot Credits (the new AI money in Redmond ), and when an environment runs out of capacity, AI features simply stop working until an admin adds more. The System Application ships a small codeunit that sits right on that boundary: codeunit 7785 “Copilot Quota” . For a cloud ext"
+  },
+  {
+   "source": "yzhums",
+   "kind": "blog",
    "title": "Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)",
    "url": "https://yzhums.com/77758/",
    "published": "2026-12-03",
    "summary": "Hi, Readers. Dynamics 365 Business Central 2026 wave 2 (BC29) is generally available. More details: General Availability: Dynamics 365 Business Central 2026 release wave 2 (BC29) . I will continue to test and share some new features that I hope will be helpful. In this post, I would like to talk about Autofill – Auto paste . This was introduced in a YouTube Short published by Microsoft yesterday ("
-  },
-  {
-   "source": "yzhums",
-   "kind": "blog",
-   "title": "Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)",
-   "url": "https://yzhums.com/77717/",
-   "published": "2026-12-02",
-   "summary": "Hi, Readers. Today I would like to share another simple but useful setting in Business Central, how to change the logo position on sales documents (Logo Position on Documents). As you know, we can set up the company logo on the Company Information page. And the logo can be displayed on various documents, such as Sales Quotes, Sales Orders, Purchase Invoices, and Credit Memos. But did you know that"
-  },
-  {
-   "source": "yzhums",
-   "kind": "blog",
-   "title": "Dynamics 365 Business Central: How to add a new menu to the Role Center",
-   "url": "https://yzhums.com/12967/",
-   "published": "2026-12-01",
-   "summary": "Hi, Readers. Today I would like to share another mini tip about Business Central, How to add a new menu to the Role Center. As you might know, the Role Center is the user’s main entry point in Business Central. Depending on the role, there are several menus in the navigation area that provide quick access to frequently used pages. For example: Business Manager But what if we want to add a new menu"
   }
  ],
  "links": {

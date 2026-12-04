@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "source": "Derived from Microsoft's public Business Central release notes and ISV documentation. Titles and links are from respective publishers.",
   "features": [
     {
@@ -56518,7 +56518,7 @@
       "version": "2026.1.0.256",
       "area": "API and integration",
       "title": "MCP Server - Access text in documents",
-      "summary": "AI agents connected through the MCP server can now read the text from PDF's, Power Points, Word file and many other documents using the OCR tool. Note that the tool does not actually runs an OCR on the image of a page, but extracts only plain text that is available on those documents.",
+      "summary": "AI agents connected through the MCP server can now extract text from PDFs, PowerPoint presentations, Word documents, and many other file types using the OCR tool. This functionality is behind a feature flag and is not enabled by default. It can be activated on request through 9altitudes. Note: The tool does not perform traditional OCR on images or scanned pages. It extracts only the text that is already embedded in the document.",
       "doc_url": "https://releasenotes.dynalogic.com/Birds%20Document%20Warehouse/",
       "country_code": "",
       "general_availability": "",
