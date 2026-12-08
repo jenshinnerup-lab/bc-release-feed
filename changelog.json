@@ -1,7 +1,150 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-08",
   "source": "Changes between daily builds of this feed. Titles and links are Microsoft's.",
   "entries": [
+    {
+      "id": "62d450e4b24b8e3ed8a3",
+      "date": "2026-12-08",
+      "change": "new",
+      "item_type": "hotfix",
+      "item_id": "dynalogic-bsc-35296",
+      "version": "3.2026.12.1",
+      "title": "Enhanced Reliability of Excel Imports",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "1a66fce83201653adea9",
+      "date": "2026-12-08",
+      "change": "new",
+      "item_type": "feature",
+      "item_id": "dynalogic-bsc-34968",
+      "version": "3.2026.12.1",
+      "title": "Bearer Token Protection",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "c1ed9de11f19fa0ac693",
+      "date": "2026-12-08",
+      "change": "new",
+      "item_type": "feature",
+      "item_id": "dynalogic-bsc-34725",
+      "version": "3.2026.12.1",
+      "title": "Improved Queue Status Translations",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "9988f6660e17fca69290",
+      "date": "2026-12-08",
+      "change": "new",
+      "item_type": "feature",
+      "item_id": "dynalogic-bsc-33502",
+      "version": "3.2026.12.1",
+      "title": "Improved OAuth Authentication Support",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "a01fccc553648a91304e",
+      "date": "2026-12-08",
+      "change": "renamed",
+      "item_type": "feature",
+      "item_id": "continia-do-83779",
+      "version": "Document Output 2026 R2 Service Pack 1",
+      "title": "The FA(3) styled view has been updated to incorporate the latest changes provided by IT.integro.",
+      "old": "Updated the FA(3) styled view with the latest changes provided by IT.integro",
+      "new": "The FA(3) styled view has been updated to incorporate the latest changes provided by IT.integro."
+    },
+    {
+      "id": "25e8a0fc4565177a8b39",
+      "date": "2026-12-08",
+      "change": "renamed",
+      "item_type": "feature",
+      "item_id": "continia-do-83332",
+      "version": "Document Output 2026 R2 Service Pack 1",
+      "title": "The CII XML structure used for ZUGFeRD and XRechnung invoices has been enhanced to improve compliance with EN 16931 and XRechnung validation rules.",
+      "old": "The CII XML structure used for ZUGFeRD and XRechnung invoices has been improved in many places, so the invoices meet the EN 16931 and XRechnung valida",
+      "new": "The CII XML structure used for ZUGFeRD and XRechnung invoices has been enhanced to improve compliance with EN 16931 and XRechnung validation rules."
+    },
+    {
+      "id": "8ba42373bac39237668e",
+      "date": "2026-12-08",
+      "change": "renamed",
+      "item_type": "feature",
+      "item_id": "continia-do-83110",
+      "version": "Document Output 2026 R2 Service Pack 1",
+      "title": "French eReporting now validates whether the seller has a VAT identifier when an invoice is reported with an exempt VAT category.",
+      "old": "Previously, an invoice could be reported with an exempt VAT category even though the seller had no VAT identifier, and the receiving platform rejected",
+      "new": "French eReporting now validates whether the seller has a VAT identifier when an invoice is reported with an exempt VAT category."
+    },
+    {
+      "id": "1dde7f3ab793b18cce56",
+      "date": "2026-12-08",
+      "change": "renamed",
+      "item_type": "feature",
+      "item_id": "continia-do-82965",
+      "version": "Document Output 2026 R2 Service Pack 1",
+      "title": "Invoice Responses (Application Responses) can now be sent from purchase credit memos, extending the functionality already available for purchase invoi",
+      "old": "With this update it's possible to emit Invoice Responses / Application Responses from Purchase Credit Memos , similar as to what is possible to do fro",
+      "new": "Invoice Responses (Application Responses) can now be sent from purchase credit memos, extending the functionality already available for purchase invoi"
+    },
+    {
+      "id": "2816a4cbdd8f0d70915d",
+      "date": "2026-12-08",
+      "change": "renamed",
+      "item_type": "feature",
+      "item_id": "continia-do-82566",
+      "version": "Document Output 2026 R2 Service Pack 1",
+      "title": "The Participation Onboarding assisted setup now takes the activated Continia apps into account when displaying available document flows, profiles, and",
+      "old": "The Participation Onboarding assisted setup previously offered every document flow, profile and business role regardless of which Continia apps were a",
+      "new": "The Participation Onboarding assisted setup now takes the activated Continia apps into account when displaying available document flows, profiles, and"
+    },
+    {
+      "id": "bdd6ccbc4e9fbe9a4b67",
+      "date": "2026-12-08",
+      "change": "renamed",
+      "item_type": "feature",
+      "item_id": "continia-do-82554",
+      "version": "Document Output 2026 R2 Service Pack 1",
+      "title": "When creating a new participation in Continia Delivery Network, Customer Onboarding is now skipped if Test Mode is enabled, allowing participations to",
+      "old": "When creating a new participation, Customer Onboarding was required even if the Continia Delivery Network was in Test Mode .",
+      "new": "When creating a new participation in Continia Delivery Network, Customer Onboarding is now skipped if Test Mode is enabled, allowing participations to"
+    },
+    {
+      "id": "33e0f1463967a056bd9f",
+      "date": "2026-12-08",
+      "change": "renamed",
+      "item_type": "feature",
+      "item_id": "continia-do-82277",
+      "version": "Document Output 2026 R2 Service Pack 1",
+      "title": "Customer Onboarding records are now handled according to the environment type when copying a Business Central environment.",
+      "old": "When copying an environment, the Customer Onboarding records are now handled accordingly.",
+      "new": "Customer Onboarding records are now handled according to the environment type when copying a Business Central environment."
+    },
+    {
+      "id": "b51bd14d838f3992248a",
+      "date": "2026-12-08",
+      "change": "renamed",
+      "item_type": "feature",
+      "item_id": "continia-do-82097",
+      "version": "Document Output 2026 R2 Service Pack 1",
+      "title": "The business process code reported in F10.1 is now automatically determined from the document when no value is specified in the Scenario Framework.",
+      "old": "Previously, the business process code reported in F10.1 was taken only from the Scenario Framework, and B1 was reported for every document the configu",
+      "new": "The business process code reported in F10.1 is now automatically determined from the document when no value is specified in the Scenario Framework."
+    },
+    {
+      "id": "7c4b7316380568944a02",
+      "date": "2026-12-08",
+      "change": "renamed",
+      "item_type": "feature",
+      "item_id": "continia-do-65379",
+      "version": "Document Output 2026 R2 Service Pack 1",
+      "title": "Self-billing invoices and credit memos can now be sent in the XRechnung and ZUGFeRD formats, supporting both UBL and CII versions.",
+      "old": "You can now send self-billing invoices and credit memos in the XRechnung and ZUGFeRD formats, for UBL and the CII versions.",
+      "new": "Self-billing invoices and credit memos can now be sent in the XRechnung and ZUGFeRD formats, supporting both UBL and CII versions."
+    },
     {
       "id": "dffb36ff09c5bdf9c125",
       "date": "2026-12-03",

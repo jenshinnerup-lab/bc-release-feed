@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07",
+ "generated_at": "2026-12-08",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -65,28 +65,28 @@
  ],
  "latest": [
   {
+   "source": "hougaard",
+   "kind": "youtube",
+   "title": "What happens if you install all the apps in Business Central?",
+   "url": "https://www.youtube.com/watch?v=FzsedSHN6iA",
+   "published": "2026-12-07",
+   "summary": "Find more information at my blog https://www.hougaard.com or follow me on https://bsky.app/profile/hougaard.bsky.social Source code can be found here: https://github.com/hougaard/Youtube-Video-Sources"
+  },
+  {
+   "source": "yzhums",
+   "kind": "blog",
+   "title": "Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)",
+   "url": "https://yzhums.com/77813/",
+   "published": "2026-12-07",
+   "summary": "Hi, Readers. Today I would like to share a small update to the Business Central Admin Center, new filtering options in the Admin Center (Environments) As you might know, we can manage our Business Central environments from the Business Central Admin Center , such as creating new environments, checking environment status, and managing updates. More details: The Business Central administration cente"
+  },
+  {
    "source": "yzhums",
    "kind": "blog",
    "title": "Dynamics 365 Business Central Blog Series: Word Add-in",
    "url": "https://yzhums.com/77067/",
    "published": "2026-12-07",
    "summary": "Articles in this series: Use improved features for report documents (New Word add-in……) Use improved features for report documents (New Word add-in……) Business Central 2024 wave 2 (BC25): Use improved features for report documents (New Word add-in......) Hi, Readers.The public preview for Dynamics 365 Business Central 2024 release wave 2 (BC25) is available. Learn more:Li... yzhums.com 2024.09.12 "
-  },
-  {
-   "source": "demiliani",
-   "kind": "blog",
-   "title": "Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.",
-   "url": "https://demiliani.com/2026/12/06/building-always-on-agents-on-azure-from-the-claude-blueprint-to-a-microsoft-architecture/",
-   "published": "2026-12-06",
-   "summary": "This post comes after a talk on this subject I had for AI Lab. Most agents wait for you to ask. An always-on agent keeps working when you are not there: it reacts to events, follows up on its own and speaks up only when something matters. In November 2026 Anthropic described how to build one in Building always-on agents by William Hu, on the Claude blog ( https://claude.com/resources/articles/buil"
-  },
-  {
-   "source": "yzhums",
-   "kind": "blog",
-   "title": "Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in",
-   "url": "https://yzhums.com/75704/",
-   "published": "2026-12-04",
-   "summary": "Hi, Readers. Today, I would like to briefly talk about how to build a Custom Tree Navigation Menu with Control Add-in. While Business Central offers powerful Role Centers and search capabilities, some business scenarios require a clean, consolidated tree menu where users can quickly access pages, reports, and data lists with custom grouping and icons. In this post, we will build a lightweight Tree"
   }
  ],
  "links": {
