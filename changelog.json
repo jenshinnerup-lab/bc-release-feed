@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-09",
   "source": "Changes between daily builds of this feed. Titles and links are Microsoft's.",
   "entries": [
+    {
+      "id": "50ae095389726f86b065",
+      "date": "2026-12-09",
+      "change": "renamed",
+      "item_type": "feature",
+      "item_id": "tasklet-ntw-492",
+      "version": "MOB5.11",
+      "title": "_HeaderStepsValues to _OrderValues",
+      "old": "Rename _HeaderStepsValues to _OrderValues",
+      "new": "_HeaderStepsValues to _OrderValues"
+    },
+    {
+      "id": "50287bf08784eb264d90",
+      "date": "2026-12-09",
+      "change": "renamed",
+      "item_type": "feature",
+      "item_id": "tasklet-ntw-2359",
+      "version": "MOB5.47 (Build 238) - April 2024",
+      "title": "Language: Use currentCultu from Mobile Device Properties for Date and Decimal DisplayFormat procedures",
+      "old": "Language: Use currentCultureName from Mobile Device Properties for Date and Decimal DisplayFormat procedures",
+      "new": "Language: Use currentCultu from Mobile Device Properties for Date and Decimal DisplayFormat procedures"
+    },
+    {
+      "id": "b7bcd3b205c7c8c951f7",
+      "date": "2026-12-09",
+      "change": "new",
+      "item_type": "feature",
+      "item_id": "continia-opp-71336",
+      "version": "OPplus 2026 R2, Service Pack 2",
+      "title": "Adds new integration events in the ApplicationSet procedure for table 5157803 OPP Application Line and pages 5157964 OPP Extended Application VE and 5",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "25331afa09fcfd4bb5c6",
+      "date": "2026-12-09",
+      "change": "renamed",
+      "item_type": "feature",
+      "item_id": "continia-do-82965",
+      "version": "Document Output 2026 R2 Service Pack 1",
+      "title": "Invoice responses (application responses) can now be sent from purchase credit memos, extending the functionality already available for purchase invoi",
+      "old": "Invoice Responses (Application Responses) can now be sent from purchase credit memos, extending the functionality already available for purchase invoi",
+      "new": "Invoice responses (application responses) can now be sent from purchase credit memos, extending the functionality already available for purchase invoi"
+    },
     {
       "id": "62d450e4b24b8e3ed8a3",
       "date": "2026-12-08",
