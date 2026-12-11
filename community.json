@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10",
+ "generated_at": "2026-12-11",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -67,26 +67,26 @@
   {
    "source": "yzhums",
    "kind": "blog",
-   "title": "Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?",
-   "url": "https://yzhums.com/77601/",
-   "published": "2026-12-09",
-   "summary": "Hi, Readers. Today I would like to share another mini tip about Business Central. There is a setting called Mark Cr. Memos as Corrections on the General Ledger Setup page. Perhaps many people have seen this setting before, but what exactly happens when we enable it? Let’s see more details. As the name suggests, when this setting is enabled, Business Central marks credit memos as corrections when p"
+   "title": "Dynamics 365 Business Central: How to check whether a field is a Normal field via AL (IsNormalField)",
+   "url": "https://yzhums.com/70625/",
+   "published": "2026-12-11",
+   "summary": "Hi, Readers. Today I would like to share another mini tip about Business Central, how to check whether a field is a Normal field via AL (IsNormalField). As you might know, there are three field classes in Business Central: FieldClass Property Normal: A regular field that stores data in the database. FlowField: A virtual field whose value is calculated based on a CalcFormula . FlowFilter: A field u"
+  },
+  {
+   "source": "demiliani",
+   "kind": "blog",
+   "title": "CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.",
+   "url": "https://demiliani.com/2026/12/10/cve-2026-142748-critical-asp-net-flaw-and-what-it-means-for-dynamics-nav-and-dynamics-365-business-central-on-premises/",
+   "published": "2026-12-10",
+   "summary": "On December 8, 2026, as part of the December Patch Tuesday , Microsoft released a fix for CVE-2026-142748 , a critical remote code execution vulnerability in ASP.NET running on the classic .NET Framework. It is rated CVSS 9.8 out of 10, it needs no login and no user interaction, and exploitation attempts have already been reported. If you run Dynamics NAV or Business Central on-premises on Windows"
   },
   {
    "source": "yzhums",
    "kind": "blog",
-   "title": "Dynamics 365 Business Central: Item substitution suggestions with Copilot are no longer available (Starting December 2, 2026)",
-   "url": "https://yzhums.com/77838/",
+   "title": "Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?",
+   "url": "https://yzhums.com/77601/",
    "published": "2026-12-09",
-   "summary": "Hi, Readers. Today I would like to share an important update about Copilot in Business Central, as you might know, Microsoft introduced Suggest item substitutions with Copilot in Business Central 2024 release wave 2 (BC25). I also shared this feature in a previous post: Business Central 2024 wave 2 (BC25): Suggest item substitutions with Copilot With this feature, Copilot could suggest substitute "
-  },
-  {
-   "source": "hougaard",
-   "kind": "youtube",
-   "title": "What happens if you install all the apps in Business Central?",
-   "url": "https://www.youtube.com/watch?v=FzsedSHN6iA",
-   "published": "2026-12-07",
-   "summary": "Find more information at my blog https://www.hougaard.com or follow me on https://bsky.app/profile/hougaard.bsky.social Source code can be found here: https://github.com/hougaard/Youtube-Video-Sources"
+   "summary": "Hi, Readers. Today I would like to share another mini tip about Business Central. There is a setting called Mark Cr. Memos as Corrections on the General Ledger Setup page. Perhaps many people have seen this setting before, but what exactly happens when we enable it? Let’s see more details. As the name suggests, when this setting is enabled, Business Central marks credit memos as corrections when p"
   }
  ],
  "links": {
