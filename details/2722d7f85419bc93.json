@@ -1,0 +1,13 @@
+{
+  "id": "2722d7f85419bc93",
+  "title": "Match sandbox database configuration to production",
+  "languages": {
+    "en": {
+      "title": "Match sandbox database configuration to production",
+      "summary": "Match to production lets administrators temporarily match a sandbox environment's database configuration to that of a typical production environment for up to 72 hours. This enables more realistic performance testing and migration validation without requiring a production environment. The sandbox automatically returns to its standard configuration after the temporary period ends.",
+      "details": "Match to production lets administrators temporarily match a sandbox environment's database configuration to that of a typical production environment for up to 72 hours. This enables more realistic performance testing and migration validation without requiring a production environment. The sandbox automatically returns to its standard configuration after the temporary period ends.",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=574127",
+      "origin": "roadmap"
+    }
+  }
+}

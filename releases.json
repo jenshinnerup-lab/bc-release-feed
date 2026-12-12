@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "source": "Derived from Microsoft's public Business Central release notes and ISV documentation. Titles and links are from respective publishers.",
   "features": [
     {
@@ -11664,12 +11664,13 @@
       "area": "Governance and administration",
       "title": "Match sandbox database configuration to production",
       "enabled_for": "",
-      "general_availability": "",
-      "doc_url": "",
+      "general_availability": "2027-12",
+      "doc_url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=574127",
       "country_code": "",
       "publisher": "Microsoft",
       "product_name": "Business Central",
-      "roadmap_id": "",
+      "roadmap_id": "574127",
+      "summary": "Match to production lets administrators temporarily match a sandbox environment's database configuration to that of a typical production environment for up to 72 hours. This enables more realistic performance testing and migration validation without requiring a production environment. The sandbox automatically returns to its standard configuration after the temporary period ends.",
       "first_seen": "2026-11-07"
     },
     {
