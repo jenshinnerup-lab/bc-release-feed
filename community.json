@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12",
+ "generated_at": "2026-12-13",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -67,6 +67,14 @@
   {
    "source": "yzhums",
    "kind": "blog",
+   "title": "Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2026)",
+   "url": "https://yzhums.com/77877/",
+   "published": "2026-12-12",
+   "summary": "Cumulative Update (December, 2026) for Microsoft Dynamics 365 Business Central is now released . BC29: CU02 Cloud (SaaS) : Managing Production and Sandbox Environments in the Admin Center Version: W1 29.2 (Platform 29.0.59471.0 + Application 29.2.59433.59544) On-Premises: Update 29.2 for Microsoft Dynamics 365 Business Central 2026 Release Wave 2 (Application Build 29.2.59433, Platform Build 29.0."
+  },
+  {
+   "source": "yzhums",
+   "kind": "blog",
    "title": "Dynamics 365 Business Central: How to check whether a field is a Normal field via AL (IsNormalField)",
    "url": "https://yzhums.com/70625/",
    "published": "2026-12-11",
@@ -79,14 +87,6 @@
    "url": "https://demiliani.com/2026/12/10/cve-2026-142748-critical-asp-net-flaw-and-what-it-means-for-dynamics-nav-and-dynamics-365-business-central-on-premises/",
    "published": "2026-12-10",
    "summary": "On December 8, 2026, as part of the December Patch Tuesday , Microsoft released a fix for CVE-2026-142748 , a critical remote code execution vulnerability in ASP.NET running on the classic .NET Framework. It is rated CVSS 9.8 out of 10, it needs no login and no user interaction, and exploitation attempts have already been reported. If you run Dynamics NAV or Business Central on-premises on Windows"
-  },
-  {
-   "source": "yzhums",
-   "kind": "blog",
-   "title": "Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?",
-   "url": "https://yzhums.com/77601/",
-   "published": "2026-12-09",
-   "summary": "Hi, Readers. Today I would like to share another mini tip about Business Central. There is a setting called Mark Cr. Memos as Corrections on the General Ledger Setup page. Perhaps many people have seen this setting before, but what exactly happens when we enable it? Let’s see more details. As the name suggests, when this setting is enabled, Business Central marks credit memos as corrections when p"
   }
  ],
  "links": {
