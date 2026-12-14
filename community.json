@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13",
+ "generated_at": "2026-12-14",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -65,6 +65,14 @@
  ],
  "latest": [
   {
+   "source": "hougaard",
+   "kind": "youtube",
+   "title": "Introducing Magic Notes for Business Central",
+   "url": "https://www.youtube.com/watch?v=eM4RyUT6DjE",
+   "published": "2026-12-13",
+   "summary": "Find more information at my blog https://www.hougaard.com or follow me on https://bsky.app/profile/hougaard.bsky.social Source code can be found here: https://github.com/hougaard/Youtube-Video-Sources"
+  },
+  {
    "source": "yzhums",
    "kind": "blog",
    "title": "Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2026)",
@@ -79,14 +87,6 @@
    "url": "https://yzhums.com/70625/",
    "published": "2026-12-11",
    "summary": "Hi, Readers. Today I would like to share another mini tip about Business Central, how to check whether a field is a Normal field via AL (IsNormalField). As you might know, there are three field classes in Business Central: FieldClass Property Normal: A regular field that stores data in the database. FlowField: A virtual field whose value is calculated based on a CalcFormula . FlowFilter: A field u"
-  },
-  {
-   "source": "demiliani",
-   "kind": "blog",
-   "title": "CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.",
-   "url": "https://demiliani.com/2026/12/10/cve-2026-142748-critical-asp-net-flaw-and-what-it-means-for-dynamics-nav-and-dynamics-365-business-central-on-premises/",
-   "published": "2026-12-10",
-   "summary": "On December 8, 2026, as part of the December Patch Tuesday , Microsoft released a fix for CVE-2026-142748 , a critical remote code execution vulnerability in ASP.NET running on the classic .NET Framework. It is rated CVSS 9.8 out of 10, it needs no login and no user interaction, and exploitation attempts have already been reported. If you run Dynamics NAV or Business Central on-premises on Windows"
   }
  ],
  "links": {
