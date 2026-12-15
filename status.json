@@ -1,25 +1,37 @@
 {
-  "updated_at": "2026-12-14T04:31:22Z",
+  "updated_at": "2026-12-15T04:31:31Z",
   "source": "One content hash per feed file, and a log of the builds that changed one. Check this before downloading the feed.",
   "files": {
     "releases.json": {
-      "hash": "e3bc15df2ea89a974747d792eab1f35ae603f25968c7293abaf31944268eab2b",
-      "updated_at": "2026-12-12T04:31:18Z"
+      "hash": "b98b3543487c70021d954ae14bf360e97d8c7635b9ef791e8f85e9be26c88380",
+      "updated_at": "2026-12-15T04:31:31Z"
     },
     "ideas.json": {
       "hash": "f8b3ab377a8f772772188c1fa27eb7bc175cecd79656a58fae7811039fcfd456",
       "updated_at": "2026-12-13T05:11:20Z"
     },
     "changelog.json": {
-      "hash": "afc3e01b095082e76b9b0ff8e3f0931ea0053131ce74b6405b52753a3775caa6",
-      "updated_at": "2026-12-11T04:31:24Z"
+      "hash": "81e38e99ae6651b532644f7f8b6e8d7988683810120f112b644bbd67bf7c8677",
+      "updated_at": "2026-12-15T04:31:31Z"
     },
     "community.json": {
-      "hash": "4705e97239b0dffd2a075f5e39b62c6e85019b43358aeba41629213cf57cd831",
-      "updated_at": "2026-12-14T04:31:22Z"
+      "hash": "2f7f0cb779fd5123adace23e56e26312c33659e53e833497eacb30e8642da4f6",
+      "updated_at": "2026-12-15T04:31:31Z"
     }
   },
   "activity": [
+    {
+      "at": "2026-12-15T04:31:31Z",
+      "files": [
+        "releases.json",
+        "changelog.json",
+        "community.json"
+      ],
+      "features": 5208,
+      "hotfixes": 9563,
+      "ideas": 3657,
+      "changelog_entries": 43
+    },
     {
       "at": "2026-12-14T04:31:22Z",
       "files": [

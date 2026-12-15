@@ -1,0 +1,13 @@
+{
+  "id": "dc8d174ab6f43e0a",
+  "title": "Create expense with no attachment",
+  "languages": {
+    "en": {
+      "title": "Create expense with no attachment",
+      "summary": "Save time when recording lower-value expenses by creating them in Expense Agent without an attachment when the amount is below the limit you set on the Expense Agent Setup page. This gives you the flexibility to record qualifying expenses even when a receipt or supporting document isn’t available. Benefits • Create qualifying expenses without requiring an attachment at the time of submission. • Set the amount limit that determines when an attachment isn’t required. • Record expenses below the co",
+      "details": "Save time when recording lower-value expenses by creating them in Expense Agent without an attachment when the amount is below the limit you set on the Expense Agent Setup page. This gives you the flexibility to record qualifying expenses even when a receipt or supporting document isn’t available. Benefits • Create qualifying expenses without requiring an attachment at the time of submission. • Set the amount limit that determines when an attachment isn’t required. • Record expenses below the configured limit even when a receipt or supporting document isn’t available.",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573604",
+      "origin": "roadmap"
+    }
+  }
+}

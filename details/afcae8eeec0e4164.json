@@ -1,0 +1,13 @@
+{
+  "id": "afcae8eeec0e4164",
+  "title": "Log the expense in a case of lost receipt",
+  "languages": {
+    "en": {
+      "title": "Log the expense in a case of lost receipt",
+      "summary": "Expense Agent helps employees keep expense submissions moving when an original receipt is unavailable. It guides employees through providing the information needed to support the expense, generates supporting documentation from those details, and enables them to continue the reimbursement process without manually creating replacement documentation. Benefits • Provides a guided process for documenting expenses when receipts are lost or unavailable. • Reduces manual effort by automatically generat",
+      "details": "Expense Agent helps employees keep expense submissions moving when an original receipt is unavailable. It guides employees through providing the information needed to support the expense, generates supporting documentation from those details, and enables them to continue the reimbursement process without manually creating replacement documentation. Benefits • Provides a guided process for documenting expenses when receipts are lost or unavailable. • Reduces manual effort by automatically generating supporting documentation from employee-provided information. • Creates a more consistent lost-receipt process for employees and finance teams.",
+      "source_url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573603",
+      "origin": "roadmap"
+    }
+  }
+}
