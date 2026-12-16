@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-16",
   "source": "Changes between daily builds of this feed. Titles and links are Microsoft's.",
   "entries": [
+    {
+      "id": "eb250e8510b18c48e377",
+      "date": "2026-12-16",
+      "change": "new",
+      "item_type": "hotfix",
+      "item_id": "continia-em-89361",
+      "version": "Expense Management 2026 R2, Service Pack 2",
+      "title": "When a company had an open mileage on a mileage rate in a foreign currency, the Continia Online synchronization failed in the other companies and appr",
+      "old": "",
+      "new": ""
+    },
+    {
+      "id": "2695f6421fcffcd54594",
+      "date": "2026-12-16",
+      "change": "removed",
+      "item_type": "feature",
+      "item_id": "f1d2805475517ca1",
+      "version": "Document Capture 2026 R1, Service Pack 8",
+      "title": "Responses in eDocuments are now sent using the network participation associated with the original document.",
+      "old": "",
+      "new": ""
+    },
     {
       "id": "c33375074aaab542c167",
       "date": "2026-12-15",

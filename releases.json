@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-16",
   "source": "Derived from Microsoft's public Business Central release notes and ISV documentation. Titles and links are from respective publishers.",
   "features": [
     {
@@ -18069,7 +18069,7 @@
       "first_seen": "2026-12-01"
     },
     {
-      "id": "f1d2805475517ca1",
+      "id": "continia-dc-85840",
       "version": "Document Capture 2026 R1, Service Pack 8",
       "area": "eDocuments",
       "title": "Responses in eDocuments are now sent using the network participation associated with the original document.",
@@ -18079,20 +18079,7 @@
       "general_availability": "April 1, 2026",
       "publisher": "Continia",
       "product_name": "Continia Document Capture",
-      "first_seen": "2026-12-02"
-    },
-    {
-      "id": "e31a2e1e5c63360f",
-      "version": "Document Capture 2026 R1, Service Pack 8",
-      "area": "The OnBeforeGetParticipation integration events in the eBilling and eOrder response codeunits are no longer raised and have been marked as obsolete. Receiver ID overrides are also no longer applied to responses.",
-      "title": "85840",
-      "summary": "85840",
-      "doc_url": "https://docs.continia.com/en-us/continia-document-capture/new-and-planned/detailed-changelogs/document-capture-2026-r1/",
-      "country_code": "",
-      "general_availability": "April 1, 2026",
-      "publisher": "Continia",
-      "product_name": "Continia Document Capture",
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-01"
     },
     {
       "id": "continia-dc-82965",
@@ -71800,6 +71787,19 @@
       "version": "Dynalogic Birds JobManager 01.05",
       "removed_at": "2026-09-28",
       "first_seen": "2026-09-23"
+    },
+    {
+      "area": "The OnBeforeGetParticipation integration events in the eBilling and eOrder response codeunits are no longer raised and have been marked as obsolete. Receiver ID overrides are also no longer applied to responses.",
+      "country_code": "",
+      "doc_url": "https://docs.continia.com/en-us/continia-document-capture/new-and-planned/detailed-changelogs/document-capture-2026-r1/",
+      "general_availability": "April 1, 2026",
+      "id": "e31a2e1e5c63360f",
+      "product_name": "Continia Document Capture",
+      "publisher": "Continia",
+      "summary": "85840",
+      "title": "85840",
+      "version": "Document Capture 2026 R1, Service Pack 8",
+      "first_seen": "2026-12-02"
     },
     {
       "area": "Sustainability management",
@@ -155328,6 +155328,19 @@
       "country_code": "",
       "publisher": "Continia",
       "product_name": "Continia Expense Management"
+    },
+    {
+      "id": "continia-em-89361",
+      "version": "Expense Management 2026 R2, Service Pack 2",
+      "functional_area": "Mileages",
+      "title": "When a company had an open mileage on a mileage rate in a foreign currency, the Continia Online synchronization failed in the other companies and appr",
+      "summary": "When a company had an open mileage on a mileage rate in a foreign currency, the Continia Online synchronization failed in the other companies and approval emails were not sent. The following error occurred: There is no Currency Exchange Rate within the filter. Filters: Currency Code: <currency code>, Starting Date: ''..<date> Mileages are now recalculated with the exchange rates and the Enable taxable Mileage and 60-day rule settings of their own company.",
+      "doc_url": "https://docs.continia.com/en-us/continia-expense-management/new-and-planned/detailed-changelogs/expense-management-2026-r2/",
+      "hotfix_id": "89361",
+      "country_code": "",
+      "publisher": "Continia",
+      "product_name": "Continia Expense Management",
+      "first_seen": "2026-12-16"
     },
     {
       "id": "continia-em-85207",

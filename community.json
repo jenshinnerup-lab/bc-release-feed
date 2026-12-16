@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15",
+ "generated_at": "2026-12-16",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -67,26 +67,26 @@
   {
    "source": "yzhums",
    "kind": "blog",
-   "title": "Dynamics 365 Business Central 2026 wave 2 (BC29.2): Use approval workflows with Fixed Asset Journals",
-   "url": "https://yzhums.com/77891/",
-   "published": "2026-12-15",
-   "summary": "Hi, Readers. Dynamics 365 Business Central 2026 wave 2 (BC29.2) is generally available. More details: Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2026) . Today I would like to share another new feature in Business Central 2026 release wave 2 (BC29.2). As you might know, Business Central supports approval workflows for various documents and journals, such as Sal"
+   "title": "Dynamics 365 Business Central: How to create a Sales Order Kanban Board using Control Add-in (Drag & Drop)",
+   "url": "https://yzhums.com/77915/",
+   "published": "2026-12-16",
+   "summary": "Hi, Readers. Today I would like to share something interesting about Business Central, how to create a Sales Order Kanban Board using Control Add-in (Drag & Drop). As you might know, Business Central already provides several ways to view and analyze data, including List, Tall Tiles, Tiles, and Analysis Mode. More details: Business Central 2024 wave 2 (BC25.1): New URL parameter to change page layo"
   },
   {
-   "source": "hougaard",
-   "kind": "youtube",
-   "title": "Introducing Magic Notes for Business Central",
-   "url": "https://www.youtube.com/watch?v=eM4RyUT6DjE",
-   "published": "2026-12-13",
-   "summary": "Find more information at my blog https://www.hougaard.com or follow me on https://bsky.app/profile/hougaard.bsky.social Source code can be found here: https://github.com/hougaard/Youtube-Video-Sources"
+   "source": "demiliani",
+   "kind": "blog",
+   "title": "MCP Events and the Business Central MCP server.",
+   "url": "https://demiliani.com/2026/12/15/mcp-events-and-the-business-central-mcp-server/",
+   "published": "2026-12-15",
+   "summary": "The Model Context Protocol (MCP) is a common standard that lets AI assistants, also called agents, connect to tools and business systems, such as Dynamics 365 Business Central. An assistant can ask a system for information or ask it to do something, and the system answers. That is how MCP has worked until now: the assistant always speaks first. AI assistants are increasingly asked to work on their"
   },
   {
    "source": "yzhums",
    "kind": "blog",
-   "title": "Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2026)",
-   "url": "https://yzhums.com/77877/",
-   "published": "2026-12-12",
-   "summary": "Cumulative Update (December, 2026) for Microsoft Dynamics 365 Business Central is now released . BC29: CU02 Cloud (SaaS) : Managing Production and Sandbox Environments in the Admin Center Version: W1 29.2 (Platform 29.0.59471.0 + Application 29.2.59433.59544) On-Premises: Update 29.2 for Microsoft Dynamics 365 Business Central 2026 Release Wave 2 (Application Build 29.2.59433, Platform Build 29.0."
+   "title": "Dynamics 365 Business Central 2026 wave 2 (BC29.2): Use approval workflows with Fixed Asset Journals",
+   "url": "https://yzhums.com/77891/",
+   "published": "2026-12-15",
+   "summary": "Hi, Readers. Dynamics 365 Business Central 2026 wave 2 (BC29.2) is generally available. More details: Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2026) . Today I would like to share another new feature in Business Central 2026 release wave 2 (BC29.2). As you might know, Business Central supports approval workflows for various documents and journals, such as Sal"
   }
  ],
  "links": {
