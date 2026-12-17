@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "source": "Derived from Microsoft's public Business Central release notes and ISV documentation. Titles and links are from respective publishers.",
   "features": [
     {
@@ -17911,6 +17911,19 @@
       "publisher": "Continia",
       "product_name": "Continia Document Capture",
       "first_seen": "2026-09-23"
+    },
+    {
+      "id": "continia-dc-88933",
+      "version": "Document Capture 2026 R1, Service Pack 8, hotfix 1",
+      "area": "Document and Templates",
+      "title": "The validation of imported XML documents has been enhanced with the following improvements",
+      "summary": "The validation of imported XML documents has been enhanced with the following improvements: Validation results are now updated when the vendor assigned to a document is changed. The Validate XML File action is now also available in the document journal. Corrected XML files are now linked to the existing document that failed validation, regardless of how the vendor was originally assigned to the document.",
+      "doc_url": "https://docs.continia.com/en-us/continia-document-capture/new-and-planned/detailed-changelogs/document-capture-2026-r1/",
+      "country_code": "",
+      "general_availability": "April 1, 2026",
+      "publisher": "Continia",
+      "product_name": "Continia Document Capture",
+      "first_seen": "2026-12-15"
     },
     {
       "id": "continia-dc-87305",
@@ -71799,6 +71812,7 @@
       "summary": "85840",
       "title": "85840",
       "version": "Document Capture 2026 R1, Service Pack 8",
+      "removed_at": "2026-12-16",
       "first_seen": "2026-12-02"
     },
     {
@@ -155331,7 +155345,7 @@
     },
     {
       "id": "continia-em-89361",
-      "version": "Expense Management 2026 R2, Service Pack 2",
+      "version": "Expense Management 2026 R2, Service Pack 2, Hotfix 1",
       "functional_area": "Mileages",
       "title": "When a company had an open mileage on a mileage rate in a foreign currency, the Continia Online synchronization failed in the other companies and appr",
       "summary": "When a company had an open mileage on a mileage rate in a foreign currency, the Continia Online synchronization failed in the other companies and approval emails were not sent. The following error occurred: There is no Currency Exchange Rate within the filter. Filters: Currency Code: <currency code>, Starting Date: ''..<date> Mileages are now recalculated with the exchange rates and the Enable taxable Mileage and 60-day rule settings of their own company.",

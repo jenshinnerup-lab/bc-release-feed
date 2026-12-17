@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16",
+ "generated_at": "2026-12-17",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -67,6 +67,14 @@
   {
    "source": "yzhums",
    "kind": "blog",
+   "title": "Dynamics 365 Business Central: 5 ways to check whether a string starts or ends with specific text in AL",
+   "url": "https://yzhums.com/20603/",
+   "published": "2026-12-17",
+   "summary": "Hi, Readers. Today I would like to share another mini tip about Business Central. When developing in AL, we sometimes need to check whether a string starts or ends with a specific value. For example: Original Text: Business Central Starts with \"Business\": True Ends with \"Central\": True Of course, we can use the standard StartsWith() and EndsWith() methods. But did you know that there are several o"
+  },
+  {
+   "source": "yzhums",
+   "kind": "blog",
    "title": "Dynamics 365 Business Central: How to create a Sales Order Kanban Board using Control Add-in (Drag & Drop)",
    "url": "https://yzhums.com/77915/",
    "published": "2026-12-16",
@@ -79,14 +87,6 @@
    "url": "https://demiliani.com/2026/12/15/mcp-events-and-the-business-central-mcp-server/",
    "published": "2026-12-15",
    "summary": "The Model Context Protocol (MCP) is a common standard that lets AI assistants, also called agents, connect to tools and business systems, such as Dynamics 365 Business Central. An assistant can ask a system for information or ask it to do something, and the system answers. That is how MCP has worked until now: the assistant always speaks first. AI assistants are increasingly asked to work on their"
-  },
-  {
-   "source": "yzhums",
-   "kind": "blog",
-   "title": "Dynamics 365 Business Central 2026 wave 2 (BC29.2): Use approval workflows with Fixed Asset Journals",
-   "url": "https://yzhums.com/77891/",
-   "published": "2026-12-15",
-   "summary": "Hi, Readers. Dynamics 365 Business Central 2026 wave 2 (BC29.2) is generally available. More details: Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2026) . Today I would like to share another new feature in Business Central 2026 release wave 2 (BC29.2). As you might know, Business Central supports approval workflows for various documents and journals, such as Sal"
   }
  ],
  "links": {

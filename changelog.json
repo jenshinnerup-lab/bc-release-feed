@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "source": "Changes between daily builds of this feed. Titles and links are Microsoft's.",
   "entries": [
+    {
+      "id": "25a64493f9d079cac7a0",
+      "date": "2026-12-17",
+      "change": "removed",
+      "item_type": "feature",
+      "item_id": "e31a2e1e5c63360f",
+      "version": "Document Capture 2026 R1, Service Pack 8",
+      "title": "85840",
+      "old": "",
+      "new": ""
+    },
     {
       "id": "eb250e8510b18c48e377",
       "date": "2026-12-16",
