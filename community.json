@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17",
+ "generated_at": "2026-12-18",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -67,6 +67,14 @@
   {
    "source": "yzhums",
    "kind": "blog",
+   "title": "Dynamics 365 Business Central: How to set/validate field values by their text names (Using Codeunit 701 “Data Type Management”)",
+   "url": "https://yzhums.com/22831/",
+   "published": "2026-12-18",
+   "summary": "Hi, Readers. Today I would like to share another mini tip about Business Central, how to set/validate field values by their text names (Using Codeunit 701 “Data Type Management”). A few years ago, I shared a simple way to find a field value by its text name (FieldName) using Codeunit 701 “Data Type Management” . More details: Dynamics 365 Business Central: How to find field value by its text name "
+  },
+  {
+   "source": "yzhums",
+   "kind": "blog",
    "title": "Dynamics 365 Business Central: 5 ways to check whether a string starts or ends with specific text in AL",
    "url": "https://yzhums.com/20603/",
    "published": "2026-12-17",
@@ -79,14 +87,6 @@
    "url": "https://yzhums.com/77915/",
    "published": "2026-12-16",
    "summary": "Hi, Readers. Today I would like to share something interesting about Business Central, how to create a Sales Order Kanban Board using Control Add-in (Drag & Drop). As you might know, Business Central already provides several ways to view and analyze data, including List, Tall Tiles, Tiles, and Analysis Mode. More details: Business Central 2024 wave 2 (BC25.1): New URL parameter to change page layo"
-  },
-  {
-   "source": "demiliani",
-   "kind": "blog",
-   "title": "MCP Events and the Business Central MCP server.",
-   "url": "https://demiliani.com/2026/12/15/mcp-events-and-the-business-central-mcp-server/",
-   "published": "2026-12-15",
-   "summary": "The Model Context Protocol (MCP) is a common standard that lets AI assistants, also called agents, connect to tools and business systems, such as Dynamics 365 Business Central. An assistant can ask a system for information or ask it to do something, and the system answers. That is how MCP has worked until now: the assistant always speaks first. AI assistants are increasingly asked to work on their"
   }
  ],
  "links": {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-18",
   "source": "Derived from Microsoft's public Business Central release notes and ISV documentation. Titles and links are from respective publishers.",
   "features": [
     {
@@ -19177,8 +19177,8 @@
       "id": "continia-dc-74309",
       "version": "Document Capture 2026 R1",
       "area": "eDocuments",
-      "title": "When copying a company in Business Central, all participation-related data is now removed from the newly created company – ensuring a clean database w",
-      "summary": "When copying a company in Business Central, all participation-related data is now removed from the newly created company – ensuring a clean database without duplicates.",
+      "title": "When copying a company in Business Central, all participation-related data is now removed from the newly created company \u0000\u0000– ensuring a clean database",
+      "summary": "When copying a company in Business Central, all participation-related data is now removed from the newly created company \u0000\u0000– ensuring a clean database without duplicates.",
       "doc_url": "https://docs.continia.com/en-us/continia-document-capture/new-and-planned/detailed-changelogs/document-capture-2026-r1/",
       "country_code": "",
       "general_availability": "April 1, 2026",
