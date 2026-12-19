@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-19",
   "source": "Derived from Microsoft's public Business Central release notes and ISV documentation. Titles and links are from respective publishers.",
   "features": [
     {
@@ -14043,7 +14043,7 @@
       "version": "Continia Banking 2026 R1, Service Pack 8",
       "area": "Payment Import",
       "title": "A new Found Entries field shows how many open entries a payment reference rule finds for its test text, as the matching does for a bank statement line",
-      "summary": "A new Found Entries field shows how many open entries a payment reference rule finds for its test text, as the matching does for a bank statement line. Nothing is applied or changed.",
+      "summary": "A new Found Entries field shows how many open entries a payment reference rule finds for its test text, as the matching does for a bank statement line. Nothing is applied or changed. See Setting up a payment reference rule .",
       "doc_url": "https://docs.continia.com/en-us/continia-banking/new-and-planned/detailed-changelogs/continia-banking-2026-r1/",
       "country_code": "",
       "general_availability": "November 1, 2026",
@@ -14979,7 +14979,7 @@
       "version": "Continia Banking 2026 R2, Service Pack 2",
       "area": "Payment Import",
       "title": "A new Found Entries field shows how many open entries a payment reference rule finds for its test text, as the matching does for a bank statement line",
-      "summary": "A new Found Entries field shows how many open entries a payment reference rule finds for its test text, as the matching does for a bank statement line. Nothing is applied or changed.",
+      "summary": "A new Found Entries field shows how many open entries a payment reference rule finds for its test text, as the matching does for a bank statement line. Nothing is applied or changed. See Setting up a payment reference rule .",
       "doc_url": "https://docs.continia.com/en-us/continia-banking/new-and-planned/detailed-changelogs/continia-banking-2026-r2/",
       "country_code": "",
       "general_availability": "October 1, 2026",

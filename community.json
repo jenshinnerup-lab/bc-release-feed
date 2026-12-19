@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18",
+ "generated_at": "2026-12-19",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -65,28 +65,28 @@
  ],
  "latest": [
   {
+   "source": "hougaard",
+   "kind": "youtube",
+   "title": "Introduction and walkthrough of Better CRM for Business Central",
+   "url": "https://www.youtube.com/watch?v=iAr5S8Qcfqg",
+   "published": "2026-12-18",
+   "summary": "Read more: https://www.hougaard.com/bettercrm Microsoft Marketplace: https://marketplace.microsoft.com/en-us/product/PUBID.hougaard-4699382%7CAID.crm%7CPAPPID.fa4a82dd-5adc-4d58-a34f-dcc11a748942?tab=Overview"
+  },
+  {
+   "source": "demiliani",
+   "kind": "blog",
+   "title": "Dynamics 365 Business Central: sharing packaged resources between apps in AL.",
+   "url": "https://demiliani.com/2026/12/18/dynamics-365-business-central-sharing-packaged-resources-between-apps-in-al/",
+   "published": "2026-12-18",
+   "summary": "A Dynamics 365 Business Central app is mostly code, but it can also carry ordinary files: a JSON configuration file, a text template for an email, an image, some sample data. These files are called packaged resources . They travel inside the app package, and the app can read them while it runs. This has been possible since Business Central 2024 release wave 2. What was missing was a way to share t"
+  },
+  {
    "source": "yzhums",
    "kind": "blog",
    "title": "Dynamics 365 Business Central: How to set/validate field values by their text names (Using Codeunit 701 “Data Type Management”)",
    "url": "https://yzhums.com/22831/",
    "published": "2026-12-18",
    "summary": "Hi, Readers. Today I would like to share another mini tip about Business Central, how to set/validate field values by their text names (Using Codeunit 701 “Data Type Management”). A few years ago, I shared a simple way to find a field value by its text name (FieldName) using Codeunit 701 “Data Type Management” . More details: Dynamics 365 Business Central: How to find field value by its text name "
-  },
-  {
-   "source": "yzhums",
-   "kind": "blog",
-   "title": "Dynamics 365 Business Central: 5 ways to check whether a string starts or ends with specific text in AL",
-   "url": "https://yzhums.com/20603/",
-   "published": "2026-12-17",
-   "summary": "Hi, Readers. Today I would like to share another mini tip about Business Central. When developing in AL, we sometimes need to check whether a string starts or ends with a specific value. For example: Original Text: Business Central Starts with \"Business\": True Ends with \"Central\": True Of course, we can use the standard StartsWith() and EndsWith() methods. But did you know that there are several o"
-  },
-  {
-   "source": "yzhums",
-   "kind": "blog",
-   "title": "Dynamics 365 Business Central: How to create a Sales Order Kanban Board using Control Add-in (Drag & Drop)",
-   "url": "https://yzhums.com/77915/",
-   "published": "2026-12-16",
-   "summary": "Hi, Readers. Today I would like to share something interesting about Business Central, how to create a Sales Order Kanban Board using Control Add-in (Drag & Drop). As you might know, Business Central already provides several ways to view and analyze data, including List, Tall Tiles, Tiles, and Analysis Mode. More details: Business Central 2024 wave 2 (BC25.1): New URL parameter to change page layo"
   }
  ],
  "links": {
