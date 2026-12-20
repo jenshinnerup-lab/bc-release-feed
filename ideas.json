@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-20",
   "source": "Derived from Microsoft's public Business Central Ideas portal (aka.ms/bcideas). Titles are the authors'; author names are left out.",
   "ideas": [
     {
@@ -31,7 +31,7 @@
       "title": "Add Filter Pane on Lookup Pages",
       "status": "Under Review",
       "planned_for": "",
-      "votes": 557,
+      "votes": 558,
       "category": "General",
       "area": "Unclassified",
       "created": "2019-05-01",
@@ -79,7 +79,7 @@
       "title": "Show number of recods in list",
       "status": "Under Review",
       "planned_for": "",
-      "votes": 450,
+      "votes": 452,
       "category": "General",
       "area": "Unclassified",
       "created": "2018-11-25",
@@ -567,6 +567,18 @@
       "feature_id": ""
     },
     {
+      "id": "b94eba1b-7264-ea11-b698-0003ff68992a",
+      "title": "Copy documents for Service Creditnota's",
+      "status": "Under Review",
+      "planned_for": "",
+      "votes": 237,
+      "category": "Service Order Management",
+      "area": "Service and support",
+      "created": "2020-03-12",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=b94eba1b-7264-ea11-b698-0003ff68992a",
+      "feature_id": ""
+    },
+    {
       "id": "e1a72ac3-e6ae-ea11-8b71-0003ff68b7e1",
       "title": "Add Expiration Date for Physical Inventory Orders / Recordings",
       "status": "Needs Votes",
@@ -588,18 +600,6 @@
       "area": "Development",
       "created": "2021-01-20",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=f7e87a45-fe5a-eb11-8fed-0003ff68c3d2",
-      "feature_id": ""
-    },
-    {
-      "id": "b94eba1b-7264-ea11-b698-0003ff68992a",
-      "title": "Copy documents for Service Creditnota's",
-      "status": "Under Review",
-      "planned_for": "",
-      "votes": 236,
-      "category": "Service Order Management",
-      "area": "Service and support",
-      "created": "2020-03-12",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=b94eba1b-7264-ea11-b698-0003ff68992a",
       "feature_id": ""
     },
     {
@@ -1359,6 +1359,18 @@
       "feature_id": ""
     },
     {
+      "id": "8ce3f6d9-f352-ea11-b699-0003ff68dcb2",
+      "title": "Correct Posted Service Invoices",
+      "status": "Under Review",
+      "planned_for": "",
+      "votes": 162,
+      "category": "Service Order Management",
+      "area": "Service and support",
+      "created": "2020-02-19",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=8ce3f6d9-f352-ea11-b699-0003ff68dcb2",
+      "feature_id": ""
+    },
+    {
       "id": "daf36183-287e-e911-80e7-0003ff689ebe",
       "title": "Production support for Docker containers",
       "status": "Completed",
@@ -1392,18 +1404,6 @@
       "area": "Unclassified",
       "created": "2022-03-01",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=14bb2a55-6d99-ec11-826d-0003ff45e043",
-      "feature_id": ""
-    },
-    {
-      "id": "8ce3f6d9-f352-ea11-b699-0003ff68dcb2",
-      "title": "Correct Posted Service Invoices",
-      "status": "Under Review",
-      "planned_for": "",
-      "votes": 160,
-      "category": "Service Order Management",
-      "area": "Service and support",
-      "created": "2020-02-19",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=8ce3f6d9-f352-ea11-b699-0003ff68dcb2",
       "feature_id": ""
     },
     {
@@ -2355,6 +2355,18 @@
       "feature_id": ""
     },
     {
+      "id": "bee515c1-b628-ef11-8ee7-6045bdb88c35",
+      "title": "Copy Company with Data or Without Data",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 122,
+      "category": "Data Migrations",
+      "area": "Governance and administration",
+      "created": "2024-06-12",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=bee515c1-b628-ef11-8ee7-6045bdb88c35",
+      "feature_id": ""
+    },
+    {
       "id": "1c5b17cf-8a3f-ee11-a81c-000d3a7bb90a",
       "title": "Cloud Dynamics 365 Business Central idle session time out",
       "status": "Needs Votes",
@@ -2376,18 +2388,6 @@
       "area": "Country and regional",
       "created": "2019-02-05",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=4647f6bd-2329-e911-9461-0003ff68daaf",
-      "feature_id": ""
-    },
-    {
-      "id": "bee515c1-b628-ef11-8ee7-6045bdb88c35",
-      "title": "Copy Company with Data or Without Data",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 121,
-      "category": "Data Migrations",
-      "area": "Governance and administration",
-      "created": "2024-06-12",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=bee515c1-b628-ef11-8ee7-6045bdb88c35",
       "feature_id": ""
     },
     {
@@ -4179,6 +4179,18 @@
       "feature_id": ""
     },
     {
+      "id": "16ba49fc-8bda-f011-ad8e-7c1e52c2b5a3",
+      "title": "Currency revaluation - separate operational and financial fx differences",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 81,
+      "category": "Financial Management",
+      "area": "Financial management",
+      "created": "2025-12-16",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=16ba49fc-8bda-f011-ad8e-7c1e52c2b5a3",
+      "feature_id": ""
+    },
+    {
       "id": "52a65ba0-5579-ea11-99e5-0003ff68dcc1",
       "title": "Support migrating profile configurations to AL customizations",
       "status": "Under Review",
@@ -4236,18 +4248,6 @@
       "area": "Manufacturing",
       "created": "2021-06-18",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ced88bdc-13d0-eb11-ba5e-0003ff45807b",
-      "feature_id": ""
-    },
-    {
-      "id": "16ba49fc-8bda-f011-ad8e-7c1e52c2b5a3",
-      "title": "Currency revaluation - separate operational and financial fx differences",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 80,
-      "category": "Financial Management",
-      "area": "Financial management",
-      "created": "2025-12-16",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=16ba49fc-8bda-f011-ad8e-7c1e52c2b5a3",
       "feature_id": ""
     },
     {
@@ -8007,6 +8007,18 @@
       "feature_id": ""
     },
     {
+      "id": "aa5c7081-465b-eb11-8fed-0003ff68c3d2",
+      "title": "ZIP file with password",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 51,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2021-01-20",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=aa5c7081-465b-eb11-8fed-0003ff68c3d2",
+      "feature_id": ""
+    },
+    {
       "id": "aba83f02-61bf-ea11-bf21-0003ff689d28",
       "title": "Let user define shortcuts using the \"Personalize\" option",
       "status": "Under Review",
@@ -8172,18 +8184,6 @@
       "area": "Governance and administration",
       "created": "2019-10-25",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=8a215d50-faf6-e911-b862-0003ff68ac6b",
-      "feature_id": ""
-    },
-    {
-      "id": "aa5c7081-465b-eb11-8fed-0003ff68c3d2",
-      "title": "ZIP file with password",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 50,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2021-01-20",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=aa5c7081-465b-eb11-8fed-0003ff68c3d2",
       "feature_id": ""
     },
     {
@@ -9507,6 +9507,18 @@
       "feature_id": ""
     },
     {
+      "id": "47f79c33-457b-ea11-99e5-0003ff68dcc1",
+      "title": "User Permission Report(s) for Auditors",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 44,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2020-04-10",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=47f79c33-457b-ea11-99e5-0003ff68dcc1",
+      "feature_id": ""
+    },
+    {
       "id": "4a4fbd14-8446-ea11-b698-0003ff68992e",
       "title": "Update Apps",
       "status": "Completed",
@@ -9804,18 +9816,6 @@
       "area": "Unclassified",
       "created": "2021-05-03",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=402f75de-1bac-eb11-89ee-0003ff45b7ac",
-      "feature_id": ""
-    },
-    {
-      "id": "47f79c33-457b-ea11-99e5-0003ff68dcc1",
-      "title": "User Permission Report(s) for Auditors",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 43,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2020-04-10",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=47f79c33-457b-ea11-99e5-0003ff68dcc1",
       "feature_id": ""
     },
     {
@@ -11919,6 +11919,18 @@
       "feature_id": ""
     },
     {
+      "id": "609fe6a1-1baf-ea11-8b71-0003ff68f609",
+      "title": "Copy Company without Transactions",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 37,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2020-06-15",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=609fe6a1-1baf-ea11-8b71-0003ff68f609",
+      "feature_id": ""
+    },
+    {
       "id": "61f3b209-c596-eb11-8ced-0003ff45e42e",
       "title": "Comment lines got disordered when using \"Create Corrective Credit Memo\"",
       "status": "Needs Votes",
@@ -12348,18 +12360,6 @@
       "area": "Development",
       "created": "2020-08-06",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=586044ef-a9d7-ea11-bf22-0003ff688bae",
-      "feature_id": ""
-    },
-    {
-      "id": "609fe6a1-1baf-ea11-8b71-0003ff68f609",
-      "title": "Copy Company without Transactions",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 36,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2020-06-15",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=609fe6a1-1baf-ea11-8b71-0003ff68f609",
       "feature_id": ""
     },
     {
@@ -13575,6 +13575,18 @@
       "feature_id": ""
     },
     {
+      "id": "13461eb5-42ef-ec11-b5cf-0003ff45834c",
+      "title": "Support jsonobject in unbound odata actions",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 33,
+      "category": "Development",
+      "area": "Development",
+      "created": "2022-06-18",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=13461eb5-42ef-ec11-b5cf-0003ff45834c",
+      "feature_id": ""
+    },
+    {
       "id": "200440e8-9821-ea11-8454-0003ff68aec5",
       "title": "Settings for posting options",
       "status": "Completed",
@@ -14031,18 +14043,6 @@
       "feature_id": ""
     },
     {
-      "id": "13461eb5-42ef-ec11-b5cf-0003ff45834c",
-      "title": "Support jsonobject in unbound odata actions",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 32,
-      "category": "Development",
-      "area": "Development",
-      "created": "2022-06-18",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=13461eb5-42ef-ec11-b5cf-0003ff45834c",
-      "feature_id": ""
-    },
-    {
       "id": "1843d08d-9a41-e711-80c0-00155d7cb38d",
       "title": "Add Quantity when selecting an item in a line",
       "status": "Under Review",
@@ -14316,6 +14316,18 @@
       "area": "Sales and marketing",
       "created": "2020-11-18",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=a09d77e5-b029-eb11-8441-0003ff68a10c",
+      "feature_id": ""
+    },
+    {
+      "id": "ac34d1ad-c119-ed11-b5d0-0003ff4597e7",
+      "title": "Email Read Receipts",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 32,
+      "category": "Development",
+      "area": "Development",
+      "created": "2022-08-11",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ac34d1ad-c119-ed11-b5d0-0003ff4597e7",
       "feature_id": ""
     },
     {
@@ -14856,18 +14868,6 @@
       "area": "Development",
       "created": "2020-04-20",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=a95b2987-4083-ea11-99e6-0003ff68a0c3",
-      "feature_id": ""
-    },
-    {
-      "id": "ac34d1ad-c119-ed11-b5d0-0003ff4597e7",
-      "title": "Email Read Receipts",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 31,
-      "category": "Development",
-      "area": "Development",
-      "created": "2022-08-11",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ac34d1ad-c119-ed11-b5d0-0003ff4597e7",
       "feature_id": ""
     },
     {
@@ -19539,6 +19539,18 @@
       "feature_id": ""
     },
     {
+      "id": "b3c72ad6-86f9-ea11-b5d9-0003ff68e671",
+      "title": "Copy sandbox environment to production - with and without transactions",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 24,
+      "category": "Tenant Administration",
+      "area": "Governance and administration",
+      "created": "2020-09-18",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=b3c72ad6-86f9-ea11-b5d9-0003ff68e671",
+      "feature_id": ""
+    },
+    {
       "id": "b589d967-b062-ee11-a81c-6045bd7a0353",
       "title": "Telemetry Events for Platform Updates during Working Hours",
       "status": "Needs Votes",
@@ -19584,6 +19596,18 @@
       "area": "Supply chain management",
       "created": "2021-12-15",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=c4bfc7e5-8f5d-ec11-a3ee-0003ff45e08b",
+      "feature_id": ""
+    },
+    {
+      "id": "cd4b7a63-3fdf-ef11-95f5-6045bd8417e6",
+      "title": "Add OptimizeForTextSearch to fields in other extensions from tableextension",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 24,
+      "category": "Development",
+      "area": "Development",
+      "created": "2025-01-30",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=cd4b7a63-3fdf-ef11-95f5-6045bd8417e6",
       "feature_id": ""
     },
     {
@@ -20340,18 +20364,6 @@
       "area": "Supply chain management",
       "created": "2024-10-29",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ae1bf4a1-d995-ef11-95f5-6045bdc01d6d",
-      "feature_id": ""
-    },
-    {
-      "id": "b3c72ad6-86f9-ea11-b5d9-0003ff68e671",
-      "title": "Copy sandbox environment to production - with and without transactions",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 23,
-      "category": "Tenant Administration",
-      "area": "Governance and administration",
-      "created": "2020-09-18",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=b3c72ad6-86f9-ea11-b5d9-0003ff68e671",
       "feature_id": ""
     },
     {
@@ -22287,18 +22299,6 @@
       "feature_id": ""
     },
     {
-      "id": "cd4b7a63-3fdf-ef11-95f5-6045bd8417e6",
-      "title": "Add OptimizeForTextSearch to fields in other extensions from tableextension",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 21,
-      "category": "Development",
-      "area": "Development",
-      "created": "2025-01-30",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=cd4b7a63-3fdf-ef11-95f5-6045bd8417e6",
-      "feature_id": ""
-    },
-    {
       "id": "cf41c33f-b65e-ee11-a81c-6045bd860508",
       "title": "G/L Trial Balance (RP6) - grand totals and exclude zero lines",
       "status": "Needs Votes",
@@ -22875,6 +22875,18 @@
       "feature_id": ""
     },
     {
+      "id": "3834388f-5904-f011-a4de-6045bdb53877",
+      "title": "Statistical account budget amounts",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 20,
+      "category": "Financial Management",
+      "area": "Financial management",
+      "created": "2025-03-19",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=3834388f-5904-f011-a4de-6045bdb53877",
+      "feature_id": ""
+    },
+    {
       "id": "3a061e63-4c53-f011-95f3-6045bdbbf440",
       "title": "Include Error Stack Trace in Job Queue Entry \"Run Once (Foreground)\" Action",
       "status": "New",
@@ -22884,6 +22896,18 @@
       "area": "Unclassified",
       "created": "2025-06-27",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=3a061e63-4c53-f011-95f3-6045bdbbf440",
+      "feature_id": ""
+    },
+    {
+      "id": "3df3c5c8-2e5f-eb11-8fed-0003ff45c6cd",
+      "title": "A permission setup to allow you to set up the user default to View mode instead of Edit mode",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 20,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2021-01-25",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=3df3c5c8-2e5f-eb11-8fed-0003ff45c6cd",
       "feature_id": ""
     },
     {
@@ -24003,18 +24027,6 @@
       "feature_id": ""
     },
     {
-      "id": "3834388f-5904-f011-a4de-6045bdb53877",
-      "title": "Statistical account budget amounts",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 19,
-      "category": "Financial Management",
-      "area": "Financial management",
-      "created": "2025-03-19",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=3834388f-5904-f011-a4de-6045bdb53877",
-      "feature_id": ""
-    },
-    {
       "id": "38a15261-22fe-ee11-a73c-6045bdb93e93",
       "title": "Please add RT0010 error message to telemetry",
       "status": "New",
@@ -24048,6 +24060,30 @@
       "area": "Project management",
       "created": "2023-08-28",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=3f67651d-a745-ee11-a81c-6045bdb4a556",
+      "feature_id": ""
+    },
+    {
+      "id": "3fbb77a0-3b2d-f011-9d48-7c1e52960760",
+      "title": "Multiple Prepayment Invoices",
+      "status": "New",
+      "planned_for": "",
+      "votes": 19,
+      "category": "Sales",
+      "area": "Sales and marketing",
+      "created": "2025-05-10",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=3fbb77a0-3b2d-f011-9d48-7c1e52960760",
+      "feature_id": ""
+    },
+    {
+      "id": "4081eeab-2645-f011-a2da-7c1e52b4c1ef",
+      "title": "Statistical Account Budgets",
+      "status": "New",
+      "planned_for": "",
+      "votes": 19,
+      "category": "Financial Management",
+      "area": "Financial management",
+      "created": "2025-06-09",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=4081eeab-2645-f011-a2da-7c1e52b4c1ef",
       "feature_id": ""
     },
     {
@@ -24951,6 +24987,18 @@
       "feature_id": ""
     },
     {
+      "id": "f62ebc0f-fac4-ee11-92bd-6045bdb614a3",
+      "title": "Create Package No. Info on Posting",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 19,
+      "category": "Inventory",
+      "area": "Supply chain management",
+      "created": "2024-02-06",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=f62ebc0f-fac4-ee11-92bd-6045bdb614a3",
+      "feature_id": ""
+    },
+    {
       "id": "f7729ef1-5ecf-f011-ad8e-000d3ae45fef",
       "title": "Save filter view in journals",
       "status": "New",
@@ -25227,6 +25275,18 @@
       "feature_id": ""
     },
     {
+      "id": "27daf7f9-98d1-e811-b96f-0003ff68a684",
+      "title": "Adjust 1099 Annual Cumulative Amounts by Vendor",
+      "status": "Under Review",
+      "planned_for": "",
+      "votes": 18,
+      "category": "Purchasing",
+      "area": "Supply chain management",
+      "created": "2018-10-16",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=27daf7f9-98d1-e811-b96f-0003ff68a684",
+      "feature_id": ""
+    },
+    {
       "id": "28d45353-c98a-ea11-99e5-0003ff689578",
       "title": "Export tables from BC to your Own AzureSQL DB",
       "status": "Needs Votes",
@@ -25272,6 +25332,18 @@
       "area": "Supply chain management",
       "created": "2023-10-04",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=2bba52f7-bd62-ee11-a81c-6045bd7a0353",
+      "feature_id": ""
+    },
+    {
+      "id": "2be3fb4d-ee03-ef11-a73c-000d3a0dc541",
+      "title": "Budget Statistical Accounts",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 18,
+      "category": "Reports and Business Intelligence",
+      "area": "Reporting and data analysis",
+      "created": "2024-04-26",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=2be3fb4d-ee03-ef11-a73c-000d3a0dc541",
       "feature_id": ""
     },
     {
@@ -25335,18 +25407,6 @@
       "feature_id": ""
     },
     {
-      "id": "3df3c5c8-2e5f-eb11-8fed-0003ff45c6cd",
-      "title": "A permission setup to allow you to set up the user default to View mode instead of Edit mode",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 18,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2021-01-25",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=3df3c5c8-2e5f-eb11-8fed-0003ff45c6cd",
-      "feature_id": ""
-    },
-    {
       "id": "3f6a5266-f982-ee11-a81c-000d3adc4046",
       "title": "Assign Item Charges to Assembly Outputs",
       "status": "New",
@@ -25359,18 +25419,6 @@
       "feature_id": ""
     },
     {
-      "id": "3fbb77a0-3b2d-f011-9d48-7c1e52960760",
-      "title": "Multiple Prepayment Invoices",
-      "status": "New",
-      "planned_for": "",
-      "votes": 18,
-      "category": "Sales",
-      "area": "Sales and marketing",
-      "created": "2025-05-10",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=3fbb77a0-3b2d-f011-9d48-7c1e52960760",
-      "feature_id": ""
-    },
-    {
       "id": "3ff505dc-42bf-ed11-9ac7-0003ff45ac6d",
       "title": "Change dimension in Customer ledger entries",
       "status": "Needs Votes",
@@ -25380,18 +25428,6 @@
       "area": "Sales and marketing",
       "created": "2023-03-10",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=3ff505dc-42bf-ed11-9ac7-0003ff45ac6d",
-      "feature_id": ""
-    },
-    {
-      "id": "4081eeab-2645-f011-a2da-7c1e52b4c1ef",
-      "title": "Statistical Account Budgets",
-      "status": "New",
-      "planned_for": "",
-      "votes": 18,
-      "category": "Financial Management",
-      "area": "Financial management",
-      "created": "2025-06-09",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=4081eeab-2645-f011-a2da-7c1e52b4c1ef",
       "feature_id": ""
     },
     {
@@ -26583,18 +26619,6 @@
       "feature_id": ""
     },
     {
-      "id": "27daf7f9-98d1-e811-b96f-0003ff68a684",
-      "title": "Adjust 1099 Annual Cumulative Amounts by Vendor",
-      "status": "Under Review",
-      "planned_for": "",
-      "votes": 17,
-      "category": "Purchasing",
-      "area": "Supply chain management",
-      "created": "2018-10-16",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=27daf7f9-98d1-e811-b96f-0003ff68a684",
-      "feature_id": ""
-    },
-    {
       "id": "288b7332-58b8-e811-b96f-0003ff68dad5",
       "title": "Create API for Projects and Tasks",
       "status": "Needs Votes",
@@ -26640,18 +26664,6 @@
       "area": "Financial management",
       "created": "2019-07-11",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=2b90e11c-d6a3-e911-80e7-0003ff68dac6",
-      "feature_id": ""
-    },
-    {
-      "id": "2be3fb4d-ee03-ef11-a73c-000d3a0dc541",
-      "title": "Budget Statistical Accounts",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 17,
-      "category": "Reports and Business Intelligence",
-      "area": "Reporting and data analysis",
-      "created": "2024-04-26",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=2be3fb4d-ee03-ef11-a73c-000d3a0dc541",
       "feature_id": ""
     },
     {
@@ -35703,6 +35715,18 @@
       "feature_id": ""
     },
     {
+      "id": "fee3cafc-cb7f-ef11-a4e6-0022485025bd",
+      "title": "User Impersonation",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 13,
+      "category": "Development",
+      "area": "Development",
+      "created": "2024-10-01",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=fee3cafc-cb7f-ef11-a4e6-0022485025bd",
+      "feature_id": ""
+    },
+    {
       "id": "00139e56-8cbd-e811-b96f-0003ff68f5c5",
       "title": "Locked Text Constants should be excluded from Translation Export",
       "status": "Under Review",
@@ -37431,6 +37455,18 @@
       "feature_id": ""
     },
     {
+      "id": "b46f1d80-404a-f111-9a90-7c1e52a34c7d",
+      "title": "Allow users to set a default List View that persists across navigation paths",
+      "status": "New",
+      "planned_for": "",
+      "votes": 12,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2026-05-07",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=b46f1d80-404a-f111-9a90-7c1e52a34c7d",
+      "feature_id": ""
+    },
+    {
       "id": "b479beb8-bba8-ef11-95f5-000d3a04161c",
       "title": "Payment Method with Bal. Account No. to respect Payment Terms",
       "status": "Needs Votes",
@@ -38007,18 +38043,6 @@
       "feature_id": ""
     },
     {
-      "id": "fee3cafc-cb7f-ef11-a4e6-0022485025bd",
-      "title": "User Impersonation",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 12,
-      "category": "Development",
-      "area": "Development",
-      "created": "2024-10-01",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=fee3cafc-cb7f-ef11-a4e6-0022485025bd",
-      "feature_id": ""
-    },
-    {
       "id": "ff0663ec-6a49-e911-867a-0003ff68f3db",
       "title": "Payment Reconciliation vs. Bank Reconciliation",
       "status": "Completed",
@@ -38436,6 +38460,18 @@
       "area": "Financial management",
       "created": "2021-01-08",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=1e59772b-c051-eb11-8fed-0003ff688ba0",
+      "feature_id": ""
+    },
+    {
+      "id": "205212d0-8d57-ec11-a3ee-0003ff45b7d1",
+      "title": "Allow to copy company with just Configuration/Setup Data i.e. exclude transactional data.",
+      "status": "New",
+      "planned_for": "",
+      "votes": 11,
+      "category": "Data Migrations",
+      "area": "Governance and administration",
+      "created": "2021-12-07",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=205212d0-8d57-ec11-a3ee-0003ff45b7d1",
       "feature_id": ""
     },
     {
@@ -40107,18 +40143,6 @@
       "feature_id": ""
     },
     {
-      "id": "b46f1d80-404a-f111-9a90-7c1e52a34c7d",
-      "title": "Allow users to set a default List View that persists across navigation paths",
-      "status": "New",
-      "planned_for": "",
-      "votes": 11,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2026-05-07",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=b46f1d80-404a-f111-9a90-7c1e52a34c7d",
-      "feature_id": ""
-    },
-    {
       "id": "b56f1feb-5168-f011-95f2-7c1e52eec559",
       "title": "Data of Opportunities, sales orders are filtered by the salesperson/buyer that is configured for the user.",
       "status": "New",
@@ -41220,18 +41244,6 @@
       "area": "Development",
       "created": "2023-03-08",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=1fd29f31-ffbd-ed11-9ac7-0003ff45ac6d",
-      "feature_id": ""
-    },
-    {
-      "id": "205212d0-8d57-ec11-a3ee-0003ff45b7d1",
-      "title": "Allow to copy company with just Configuration/Setup Data i.e. exclude transactional data.",
-      "status": "New",
-      "planned_for": "",
-      "votes": 10,
-      "category": "Data Migrations",
-      "area": "Governance and administration",
-      "created": "2021-12-07",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=205212d0-8d57-ec11-a3ee-0003ff45b7d1",
       "feature_id": ""
     },
     {
@@ -42711,6 +42723,18 @@
       "feature_id": ""
     },
     {
+      "id": "acc0bbed-c9fe-ee11-a73c-6045bdb93e93",
+      "title": "Statistical Budget Entries",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 10,
+      "category": "Financial Management",
+      "area": "Financial management",
+      "created": "2024-04-20",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=acc0bbed-c9fe-ee11-a73c-6045bdb93e93",
+      "feature_id": ""
+    },
+    {
       "id": "adb57e68-ab34-e911-9461-0003ff68b41d",
       "title": "Modification/Event Request: Notification Entry Dispatcher GetHTMLBodyText",
       "status": "Declined",
@@ -42996,6 +43020,18 @@
       "area": "Development",
       "created": "2021-02-11",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ca1f3d18-5d6c-eb11-8fed-0003ff45d29f",
+      "feature_id": ""
+    },
+    {
+      "id": "ca9f2b61-aaf8-f111-bcef-7c1e52e62a1b",
+      "title": "Flexible Layout for Bank Reconciliation",
+      "status": "New",
+      "planned_for": "",
+      "votes": 10,
+      "category": "Financial Management",
+      "area": "Financial management",
+      "created": "2026-12-15",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ca9f2b61-aaf8-f111-bcef-7c1e52e62a1b",
       "feature_id": ""
     },
     {
