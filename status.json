@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:12:36Z",
+  "updated_at": "2026-12-22T04:31:16Z",
   "source": "One content hash per feed file, and a log of the builds that changed one. Check this before downloading the feed.",
   "files": {
     "releases.json": {
@@ -15,11 +15,21 @@
       "updated_at": "2026-12-18T04:31:29Z"
     },
     "community.json": {
-      "hash": "39da37abef86bca8e508981bc9ce5a2f934a65bd7e9db6a902892ded06f93144",
-      "updated_at": "2026-12-19T04:31:29Z"
+      "hash": "d4147859a045c388dcdb1d86cb0b3d2a2af95c3fb7a5d55b9c9d1a58e6d284fe",
+      "updated_at": "2026-12-22T04:31:16Z"
     }
   },
   "activity": [
+    {
+      "at": "2026-12-22T04:31:16Z",
+      "files": [
+        "community.json"
+      ],
+      "features": 5209,
+      "hotfixes": 9564,
+      "ideas": 3660,
+      "changelog_entries": 0
+    },
     {
       "at": "2026-12-20T05:12:36Z",
       "files": [

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21",
+ "generated_at": "2026-12-22",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -65,28 +65,28 @@
  ],
  "latest": [
   {
-   "source": "hougaard",
-   "kind": "youtube",
-   "title": "Introduction and walkthrough of Better CRM for Business Central",
-   "url": "https://www.youtube.com/watch?v=iAr5S8Qcfqg",
-   "published": "2026-12-18",
-   "summary": "Read more: https://www.hougaard.com/bettercrm Microsoft Marketplace: https://marketplace.microsoft.com/en-us/product/PUBID.hougaard-4699382%7CAID.crm%7CPAPPID.fa4a82dd-5adc-4d58-a34f-dcc11a748942?tab=Overview"
+   "source": "yzhums",
+   "kind": "blog",
+   "title": "Dynamics 365 Business Central Blog Series: JavaScript Control Add-ins",
+   "url": "https://yzhums.com/77996/",
+   "published": "2026-12-22",
+   "summary": "Hi, Readers. Today I would like to share another collection of articles about Business Central. Over the past few months, I have shared several practical examples of using JavaScript Control Add-ins to extend the Business Central user interface. As you might know, Control Add-ins allow developers to integrate custom user interfaces and JavaScript functionality into Business Central pages. By combi"
   },
   {
    "source": "demiliani",
    "kind": "blog",
-   "title": "Dynamics 365 Business Central: sharing packaged resources between apps in AL.",
-   "url": "https://demiliani.com/2026/12/18/dynamics-365-business-central-sharing-packaged-resources-between-apps-in-al/",
-   "published": "2026-12-18",
-   "summary": "A Dynamics 365 Business Central app is mostly code, but it can also carry ordinary files: a JSON configuration file, a text template for an email, an image, some sample data. These files are called packaged resources . They travel inside the app package, and the app can read them while it runs. This has been possible since Business Central 2024 release wave 2. What was missing was a way to share t"
+   "title": "Skills over MCP: shipping agent know-how with your tools.",
+   "url": "https://demiliani.com/2026/12/21/skills-over-mcp-shipping-agent-know-how-with-your-tools/",
+   "published": "2026-12-21",
+   "summary": "Model Context Protocol (MCP) is good at telling an agent what it can do. Tools have names, schemas and descriptions. It says much less about how the work should be done. An agent that sees create_sales_order and get_customer tools till doesn’t know your credit-hold rules, which fields to check first, or in which order the calls make sense. That kind of know-how is what Agent Skills capture: a fold"
   },
   {
-   "source": "yzhums",
-   "kind": "blog",
-   "title": "Dynamics 365 Business Central: How to set/validate field values by their text names (Using Codeunit 701 “Data Type Management”)",
-   "url": "https://yzhums.com/22831/",
-   "published": "2026-12-18",
-   "summary": "Hi, Readers. Today I would like to share another mini tip about Business Central, how to set/validate field values by their text names (Using Codeunit 701 “Data Type Management”). A few years ago, I shared a simple way to find a field value by its text name (FieldName) using Codeunit 701 “Data Type Management” . More details: Dynamics 365 Business Central: How to find field value by its text name "
+   "source": "hougaard",
+   "kind": "youtube",
+   "title": "Can you code AL with Mistral 5 Nano - Local AL AI Part 2 for Business Central",
+   "url": "https://www.youtube.com/watch?v=OyXkgR5X4do",
+   "published": "2026-12-21",
+   "summary": "Find more information at my blog https://www.hougaard.com or follow me on https://bsky.app/profile/hougaard.bsky.social Source code can be found here: https://github.com/hougaard/Youtube-Video-Sources"
   }
  ],
  "links": {
