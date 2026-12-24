@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23",
+ "generated_at": "2026-12-24",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -67,26 +67,26 @@
   {
    "source": "yzhums",
    "kind": "blog",
+   "title": "My Dynamics 365 Community life in 2026",
+   "url": "https://yzhums.com/78063/",
+   "published": "2026-12-24",
+   "summary": "Hi, Readers. There’s not much time left until 2026 ends but I hope you spend the rest of the year happily! At the end of the year I would like to briefly summarize my Dynamics 365 Community life this year. Dynamics 365 Community is the community of the first party of Microsoft, you can engage with experts and peers in the forums, discover blogs, webinars, videos, events, and more. Welcome to the n"
+  },
+  {
+   "source": "yzhums",
+   "kind": "blog",
    "title": "Dynamics 365 Business Central: How to export Item List to Excel with pictures (Using JavaScript Control Add-in and ExcelJS)",
    "url": "https://yzhums.com/78009/",
    "published": "2026-12-23",
    "summary": "Hi, Readers. Today I would like to share another interesting customization example in Business Central. Recently, I came across a customer requirement: Is it possible to export the Item List to Excel, including the item pictures? For example, As you might know, Business Central provides the standard Open in Excel functionality, which allows users to export data from list pages to Excel. For exampl"
   },
   {
-   "source": "yzhums",
-   "kind": "blog",
-   "title": "Dynamics 365 Business Central Blog Series: JavaScript Control Add-ins",
-   "url": "https://yzhums.com/77996/",
-   "published": "2026-12-22",
-   "summary": "Hi, Readers. Today I would like to share another collection of articles about Business Central. Over the past few months, I have shared several practical examples of using JavaScript Control Add-ins to extend the Business Central user interface. As you might know, Control Add-ins allow developers to integrate custom user interfaces and JavaScript functionality into Business Central pages. By combi"
-  },
-  {
    "source": "demiliani",
    "kind": "blog",
-   "title": "Copilots & Agents for BC #8: who’s in charge here?",
-   "url": "https://demiliani.com/2026/12/22/copilots-agents-for-bc-8-whos-in-charge-here/",
-   "published": "2026-12-22",
-   "summary": "Handing off customer requests between AI agents with Azure Logic Apps Agent Loop and Business Central. The CronusConf Chronicles, part 8 of 9. This series follows Cronus Events through the conference lifecycle, one chapter at a time, from our book Copilots and Agents for Dynamics 365 Business Central . Start here for the whole story. Previously at Cronus Events … At CronusConf, attendees could ask"
+   "title": "Copilots & Agents for BC #9: The conference is over. The learning isn’t.",
+   "url": "https://demiliani.com/2026/12/23/copilots-agents-for-bc-9-the-conference-is-over-the-learning-isnt/",
+   "published": "2026-12-23",
+   "summary": "Building a post-event AI agent with .NET, Microsoft Agent Framework, and Azure AI Search, on the web and in Business Central. The CronusConf Chronicles, part 9 of 9. This series follows Cronus Events through the conference lifecycle, one chapter at a time, from our book *Copilots and Agents for Dynamics 365 Business Central “. Start here for the whole story. Previously at Cronus Events … In Part 8"
   }
  ],
  "links": {

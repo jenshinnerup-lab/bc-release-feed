@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-24",
   "source": "Changes between daily builds of this feed. Titles and links are Microsoft's.",
   "entries": [
+    {
+      "id": "edb3e43b6d380833a2e8",
+      "date": "2026-12-24",
+      "change": "date_changed",
+      "item_type": "feature",
+      "item_id": "1557f5ff098d5281",
+      "version": "29.0",
+      "title": "Enable Microsoft Copilot chat experience",
+      "old": "2026-10",
+      "new": "2027-01"
+    },
     {
       "id": "0bc7cda19daa30f046d0",
       "date": "2026-12-18",

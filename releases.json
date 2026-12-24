@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-24",
   "source": "Derived from Microsoft's public Business Central release notes and ISV documentation. Titles and links are from respective publishers.",
   "features": [
     {
@@ -10270,7 +10270,7 @@
       "area": "Copilot and agents",
       "title": "Enable Microsoft Copilot chat experience",
       "enabled_for": "",
-      "general_availability": "2026-10",
+      "general_availability": "2027-01",
       "doc_url": "https://learn.microsoft.com/dynamics365/business-central/chat-with-copilot",
       "country_code": "",
       "publisher": "Microsoft",
