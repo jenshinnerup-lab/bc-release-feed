@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25",
+ "generated_at": "2026-12-26",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -65,6 +65,14 @@
  ],
  "latest": [
   {
+   "source": "demiliani",
+   "kind": "blog",
+   "title": "Copilot in Dynamics 365 Business Central: no more an halfway experience.",
+   "url": "https://demiliani.com/2026/12/25/copilot-in-dynamics-365-business-central-no-more-an-halfway-experience/",
+   "published": "2026-12-25",
+   "summary": "For a long time, Copilot in Dynamics 365 Business Central felt like a close relative of the “real” Microsoft Copilot : useful, but living in its own little (and hybrid) world. With Dynamics 365 Business Central version 29 (2026 release wave 2) this changes. The old Chat with Copilot pane is gone, and in its place you get Microsoft Copilot itself , directly inside your ERP. The Copilot button is st"
+  },
+  {
    "source": "yzhums",
    "kind": "blog",
    "title": "My Dynamics 365 Community life in 2026",
@@ -79,14 +87,6 @@
    "url": "https://yzhums.com/78009/",
    "published": "2026-12-23",
    "summary": "Hi, Readers. Today I would like to share another interesting customization example in Business Central. Recently, I came across a customer requirement: Is it possible to export the Item List to Excel, including the item pictures? For example, As you might know, Business Central provides the standard Open in Excel functionality, which allows users to export data from list pages to Excel. For exampl"
-  },
-  {
-   "source": "demiliani",
-   "kind": "blog",
-   "title": "Copilots & Agents for BC #9: The conference is over. The learning isn’t.",
-   "url": "https://demiliani.com/2026/12/23/copilots-agents-for-bc-9-the-conference-is-over-the-learning-isnt/",
-   "published": "2026-12-23",
-   "summary": "Building a post-event AI agent with .NET, Microsoft Agent Framework, and Azure AI Search, on the web and in Business Central. The CronusConf Chronicles, part 9 of 9. This series follows Cronus Events through the conference lifecycle, one chapter at a time, from our book *Copilots and Agents for Dynamics 365 Business Central “. Start here for the whole story. Previously at Cronus Events … In Part 8"
   }
  ],
  "links": {
