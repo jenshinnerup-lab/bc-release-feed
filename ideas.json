@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-27",
   "source": "Derived from Microsoft's public Business Central Ideas portal (aka.ms/bcideas). Titles are the authors'; author names are left out.",
   "ideas": [
     {
@@ -7,7 +7,7 @@
       "title": "Increase Length of Application object Identifier to 50 Characters.",
       "status": "Under Review",
       "planned_for": "",
-      "votes": 734,
+      "votes": 735,
       "category": "Development",
       "area": "Development",
       "created": "2019-11-08",
@@ -55,7 +55,7 @@
       "title": "Property to set focus on specific Text box",
       "status": "Under Review",
       "planned_for": "",
-      "votes": 518,
+      "votes": 519,
       "category": "Development",
       "area": "Development",
       "created": "2019-10-11",
@@ -79,7 +79,7 @@
       "title": "Show number of recods in list",
       "status": "Under Review",
       "planned_for": "",
-      "votes": 452,
+      "votes": 453,
       "category": "General",
       "area": "Unclassified",
       "created": "2018-11-25",
@@ -127,7 +127,7 @@
       "title": "HTML Editor Control Add-in",
       "status": "Under Review",
       "planned_for": "",
-      "votes": 399,
+      "votes": 400,
       "category": "Development",
       "area": "Development",
       "created": "2019-05-01",
@@ -487,7 +487,7 @@
       "title": "To add the ability to specify the dimension to the posted entries and check mandatory dimensions for Realized Gains Acc./Realized Losses Acc",
       "status": "Under Review",
       "planned_for": "",
-      "votes": 255,
+      "votes": 256,
       "category": "Financial Management",
       "area": "Financial management",
       "created": "2019-04-05",
@@ -2643,6 +2643,18 @@
       "feature_id": ""
     },
     {
+      "id": "4b445c86-7cb2-eb11-89ee-0003ff4588e4",
+      "title": "Undo Warehouse Pick",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 115,
+      "category": "Warehousing",
+      "area": "Supply chain management",
+      "created": "2021-05-11",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=4b445c86-7cb2-eb11-89ee-0003ff4588e4",
+      "feature_id": ""
+    },
+    {
       "id": "da248746-2781-e811-9cca-0003ff68b415",
       "title": "Create Functionality for Multiple Remit Address on Vendors",
       "status": "Planned",
@@ -2664,18 +2676,6 @@
       "area": "Unclassified",
       "created": "2020-05-14",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=18e0db1d-cd95-ea11-99e5-0003ff68aebe",
-      "feature_id": ""
-    },
-    {
-      "id": "4b445c86-7cb2-eb11-89ee-0003ff4588e4",
-      "title": "Undo Warehouse Pick",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 114,
-      "category": "Warehousing",
-      "area": "Supply chain management",
-      "created": "2021-05-11",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=4b445c86-7cb2-eb11-89ee-0003ff4588e4",
       "feature_id": ""
     },
     {
@@ -3567,6 +3567,18 @@
       "feature_id": ""
     },
     {
+      "id": "1503aff3-f7e4-e911-b3b9-0003ff68f5d3",
+      "title": "Allow sorting for multiple fields",
+      "status": "Under Review",
+      "planned_for": "",
+      "votes": 90,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2019-10-02",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=1503aff3-f7e4-e911-b3b9-0003ff68f5d3",
+      "feature_id": ""
+    },
+    {
       "id": "5e163c40-3aec-e911-b862-0003ff68ac6b",
       "title": "New permission setup",
       "status": "Completed",
@@ -3612,18 +3624,6 @@
       "area": "Governance and administration",
       "created": "2020-07-14",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=f6918405-8ac5-ea11-bf21-0003ff68dcb2",
-      "feature_id": ""
-    },
-    {
-      "id": "1503aff3-f7e4-e911-b3b9-0003ff68f5d3",
-      "title": "Allow sorting for multiple fields",
-      "status": "Under Review",
-      "planned_for": "",
-      "votes": 89,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2019-10-02",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=1503aff3-f7e4-e911-b3b9-0003ff68f5d3",
       "feature_id": ""
     },
     {
@@ -8403,6 +8403,18 @@
       "feature_id": ""
     },
     {
+      "id": "6c199b8f-63a7-f111-85cd-0022484d9fbd",
+      "title": "Remove Business Central Administrator Restrictions for Partner Users in Customer Sandbox Environments",
+      "status": "New",
+      "planned_for": "",
+      "votes": 49,
+      "category": "General",
+      "area": "Unclassified",
+      "created": "2026-09-03",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=6c199b8f-63a7-f111-85cd-0022484d9fbd",
+      "feature_id": ""
+    },
+    {
       "id": "80039855-e223-ef11-8ee7-000d3a7d5bd6",
       "title": "Discerning a reversed purchase receipt and Disconnect the action of cancelling a posted purchase invoice from the action of undoing a purchase receipt",
       "status": "Needs Votes",
@@ -8496,6 +8508,18 @@
       "area": "Financial management",
       "created": "2022-02-21",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=e7c75e57-e592-ec11-826d-0003ff45e64a",
+      "feature_id": ""
+    },
+    {
+      "id": "efdfcfbf-95b7-ea11-bf21-0003ff68be05",
+      "title": "Compress Prepayment to Sales&Receivable and Purchase&Payable Setup",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 49,
+      "category": "Financial Management",
+      "area": "Financial management",
+      "created": "2020-06-26",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=efdfcfbf-95b7-ea11-bf21-0003ff68be05",
       "feature_id": ""
     },
     {
@@ -8811,18 +8835,6 @@
       "feature_id": ""
     },
     {
-      "id": "6c199b8f-63a7-f111-85cd-0022484d9fbd",
-      "title": "Remove Business Central Administrator Restrictions for Partner Users in Customer Sandbox Environments",
-      "status": "New",
-      "planned_for": "",
-      "votes": 47,
-      "category": "General",
-      "area": "Unclassified",
-      "created": "2026-09-03",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=6c199b8f-63a7-f111-85cd-0022484d9fbd",
-      "feature_id": ""
-    },
-    {
       "id": "793b37c7-7767-ee11-a81c-00224852ff9c",
       "title": "Consider Expiration Date on Planning Worksheet",
       "status": "New",
@@ -8904,18 +8916,6 @@
       "area": "Development",
       "created": "2021-01-14",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=d759bc0a-7156-eb11-8fed-0003ff688ba0",
-      "feature_id": ""
-    },
-    {
-      "id": "efdfcfbf-95b7-ea11-bf21-0003ff68be05",
-      "title": "Compress Prepayment to Sales&Receivable and Purchase&Payable Setup",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 47,
-      "category": "Financial Management",
-      "area": "Financial management",
-      "created": "2020-06-26",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=efdfcfbf-95b7-ea11-bf21-0003ff68be05",
       "feature_id": ""
     },
     {
@@ -11487,6 +11487,18 @@
       "feature_id": ""
     },
     {
+      "id": "1883a491-973d-ee11-a81c-6045bdb6c2ac",
+      "title": "External User in Business central Able to login the mobile application.",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 38,
+      "category": "Development",
+      "area": "Development",
+      "created": "2023-08-18",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=1883a491-973d-ee11-a81c-6045bdb6c2ac",
+      "feature_id": ""
+    },
+    {
       "id": "25bfbca6-3371-eb11-8fed-0003ff45c929",
       "title": "Email return order confirmations",
       "status": "Needs Votes",
@@ -11820,18 +11832,6 @@
       "area": "Financial management",
       "created": "2024-09-05",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=0de0bafe-896b-ef11-a4e5-000d3a7dc745",
-      "feature_id": ""
-    },
-    {
-      "id": "1883a491-973d-ee11-a81c-6045bdb6c2ac",
-      "title": "External User in Business central Able to login the mobile application.",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 37,
-      "category": "Development",
-      "area": "Development",
-      "created": "2023-08-18",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=1883a491-973d-ee11-a81c-6045bdb6c2ac",
       "feature_id": ""
     },
     {
@@ -18699,6 +18699,18 @@
       "feature_id": ""
     },
     {
+      "id": "cd4b7a63-3fdf-ef11-95f5-6045bd8417e6",
+      "title": "Add OptimizeForTextSearch to fields in other extensions from tableextension",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 25,
+      "category": "Development",
+      "area": "Development",
+      "created": "2025-01-30",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=cd4b7a63-3fdf-ef11-95f5-6045bd8417e6",
+      "feature_id": ""
+    },
+    {
       "id": "d0e30fd9-e1f0-e911-b862-0003ff68d4fc",
       "title": "Posted sales shipment with more than one sales order",
       "status": "Needs Votes",
@@ -19596,18 +19608,6 @@
       "area": "Supply chain management",
       "created": "2021-12-15",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=c4bfc7e5-8f5d-ec11-a3ee-0003ff45e08b",
-      "feature_id": ""
-    },
-    {
-      "id": "cd4b7a63-3fdf-ef11-95f5-6045bd8417e6",
-      "title": "Add OptimizeForTextSearch to fields in other extensions from tableextension",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 24,
-      "category": "Development",
-      "area": "Development",
-      "created": "2025-01-30",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=cd4b7a63-3fdf-ef11-95f5-6045bd8417e6",
       "feature_id": ""
     },
     {
@@ -22647,6 +22647,18 @@
       "feature_id": ""
     },
     {
+      "id": "13d679ec-349d-f111-a3d0-0022484e145a",
+      "title": "EPR reporting",
+      "status": "New",
+      "planned_for": "",
+      "votes": 20,
+      "category": "Sustainability",
+      "area": "Sustainability management",
+      "created": "2026-08-21",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=13d679ec-349d-f111-a3d0-0022484e145a",
+      "feature_id": ""
+    },
+    {
       "id": "1c8ee730-4f19-e711-80c0-00155d460d59",
       "title": "Delete Customers",
       "status": "Needs Votes",
@@ -23871,18 +23883,6 @@
       "feature_id": ""
     },
     {
-      "id": "13d679ec-349d-f111-a3d0-0022484e145a",
-      "title": "EPR reporting",
-      "status": "New",
-      "planned_for": "",
-      "votes": 19,
-      "category": "Sustainability",
-      "area": "Sustainability management",
-      "created": "2026-08-21",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=13d679ec-349d-f111-a3d0-0022484e145a",
-      "feature_id": ""
-    },
-    {
       "id": "155a1032-8a9d-ed11-9ac4-0003ff459827",
       "title": "Extend the Define content of created warehouse documents with filters release",
       "status": "Needs Votes",
@@ -24192,6 +24192,18 @@
       "area": "Sales and marketing",
       "created": "2022-09-15",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=5672513c-f534-ed11-97b0-0003ff45a619",
+      "feature_id": ""
+    },
+    {
+      "id": "598d8983-e866-ec11-a3ee-0003ff458083",
+      "title": "It must be possible to attach documents in a Fixed Assets G/L Journal and Fixed Asset Journals",
+      "status": "Needs Votes",
+      "planned_for": "",
+      "votes": 19,
+      "category": "Financial Management",
+      "area": "Financial management",
+      "created": "2021-12-27",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=598d8983-e866-ec11-a3ee-0003ff458083",
       "feature_id": ""
     },
     {
@@ -25596,18 +25608,6 @@
       "area": "Unclassified",
       "created": "2020-01-28",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=56d7231b-e441-ea11-b698-0003ff689f0b",
-      "feature_id": ""
-    },
-    {
-      "id": "598d8983-e866-ec11-a3ee-0003ff458083",
-      "title": "It must be possible to attach documents in a Fixed Assets G/L Journal and Fixed Asset Journals",
-      "status": "Needs Votes",
-      "planned_for": "",
-      "votes": 18,
-      "category": "Financial Management",
-      "area": "Financial management",
-      "created": "2021-12-27",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=598d8983-e866-ec11-a3ee-0003ff458083",
       "feature_id": ""
     },
     {
@@ -37659,6 +37659,18 @@
       "feature_id": ""
     },
     {
+      "id": "ca9f2b61-aaf8-f111-bcef-7c1e52e62a1b",
+      "title": "Flexible Layout for Bank Reconciliation",
+      "status": "New",
+      "planned_for": "",
+      "votes": 12,
+      "category": "Financial Management",
+      "area": "Financial management",
+      "created": "2026-12-15",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ca9f2b61-aaf8-f111-bcef-7c1e52e62a1b",
+      "feature_id": ""
+    },
+    {
       "id": "cde6cccb-97c7-f111-aad1-000d3a0d6f02",
       "title": "ISO 20022 XML files in DK",
       "status": "New",
@@ -41919,6 +41931,18 @@
       "feature_id": ""
     },
     {
+      "id": "62c549e3-78f8-f111-bcef-7c1e52f8a48c",
+      "title": "Quality Management at goods receipt",
+      "status": "New",
+      "planned_for": "",
+      "votes": 10,
+      "category": "Warehousing",
+      "area": "Supply chain management",
+      "created": "2026-12-15",
+      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=62c549e3-78f8-f111-bcef-7c1e52f8a48c",
+      "feature_id": ""
+    },
+    {
       "id": "62e0674d-8d3a-ed11-97b1-0003ff45e08c",
       "title": "Job queue / BC License",
       "status": "Needs Votes",
@@ -43020,18 +43044,6 @@
       "area": "Development",
       "created": "2021-02-11",
       "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ca1f3d18-5d6c-eb11-8fed-0003ff45d29f",
-      "feature_id": ""
-    },
-    {
-      "id": "ca9f2b61-aaf8-f111-bcef-7c1e52e62a1b",
-      "title": "Flexible Layout for Bank Reconciliation",
-      "status": "New",
-      "planned_for": "",
-      "votes": 10,
-      "category": "Financial Management",
-      "area": "Financial management",
-      "created": "2026-12-15",
-      "url": "https://experience.dynamics.com/ideas/idea/?ideaid=ca9f2b61-aaf8-f111-bcef-7c1e52e62a1b",
       "feature_id": ""
     },
     {
