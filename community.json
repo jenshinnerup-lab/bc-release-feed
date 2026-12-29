@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28",
+ "generated_at": "2026-12-29",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -65,28 +65,28 @@
  ],
  "latest": [
   {
+   "source": "demiliani",
+   "kind": "blog",
+   "title": "Model routing for LLMs with Azure OpenAI.",
+   "url": "https://demiliani.com/2026/12/28/model-routing-for-llms-with-azure-openai/",
+   "published": "2026-12-28",
+   "summary": "When creating real-world AI solutions, not every question needs your most powerful AI model. Model routing is a small decision step that reads each request and sends it to the model that fits it best. Think of a company help desk. A password reset goes to first-level support, while a tricky production outage goes to a senior engineer. LLMs work the same way: “ Translate this sentence into Italian "
+  },
+  {
+   "source": "hougaard",
+   "kind": "youtube",
+   "title": "Dear Microsoft, all I want for Business Central is this :)",
+   "url": "https://www.youtube.com/watch?v=rTI5doKYr1M",
+   "published": "2026-12-28",
+   "summary": "Find more information at my blog https://www.hougaard.com or follow me on https://bsky.app/profile/hougaard.bsky.social Source code can be found here: https://github.com/hougaard/Youtube-Video-Sources"
+  },
+  {
    "source": "waldo",
    "kind": "blog",
    "title": "Dozer: one window for all your AI Coding sessions (Codex, Claude, LocalAI, GhC)",
    "url": "https://waldo.be/2026/12/27/dozer-one-window-for-all-your-claude-code-sessions/",
    "published": "2026-12-27",
    "summary": "I have a Claude account for work, and one of my own. I run sessions in a lot of project folders, on more than one Mac. And at some point, I noticed that I was spending my time on the wrong thing: finding out which session was waiting for me. You know how it goes. You give an agent a task and switch to another one. Ten minutes later you come back, and the first one has been waiting all that time .."
-  },
-  {
-   "source": "demiliani",
-   "kind": "blog",
-   "title": "Copilot in Dynamics 365 Business Central: no more an halfway experience.",
-   "url": "https://demiliani.com/2026/12/25/copilot-in-dynamics-365-business-central-no-more-an-halfway-experience/",
-   "published": "2026-12-25",
-   "summary": "For a long time, Copilot in Dynamics 365 Business Central felt like a close relative of the “real” Microsoft Copilot : useful, but living in its own little (and hybrid) world. With Dynamics 365 Business Central version 29 (2026 release wave 2) this changes. The old Chat with Copilot pane is gone, and in its place you get Microsoft Copilot itself , directly inside your ERP. The Copilot button is st"
-  },
-  {
-   "source": "yzhums",
-   "kind": "blog",
-   "title": "My Dynamics 365 Community life in 2026",
-   "url": "https://yzhums.com/78063/",
-   "published": "2026-12-24",
-   "summary": "Hi, Readers. There’s not much time left until 2026 ends but I hope you spend the rest of the year happily! At the end of the year I would like to briefly summarize my Dynamics 365 Community life this year. Dynamics 365 Community is the community of the first party of Microsoft, you can engage with experts and peers in the forums, discover blogs, webinars, videos, events, and more. Welcome to the n"
   }
  ],
  "links": {
