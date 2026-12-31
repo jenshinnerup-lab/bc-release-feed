@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30",
+ "generated_at": "2026-12-31",
  "source": "What people outside Microsoft have written about these features. Matched on the feature's own title or a link to Microsoft's page.",
  "sources": [
   {
@@ -67,26 +67,26 @@
   {
    "source": "demiliani",
    "kind": "blog",
+   "title": "What a year of AI projects taught me.",
+   "url": "https://demiliani.com/2026/12/30/what-a-year-of-ai-projects-taught-me/",
+   "published": "2026-12-30",
+   "summary": "The end of the year is a good moment to stop and look back. In 2026 I analyzed and worked on many AI projects and delivered many AI training sessions to partners. The technology moved very fast, but the most useful lessons were surprisingly practical. I have also noticed that interest in AI solutions inside companies keeps growing always more, while very few of those solutions are actually impleme"
+  },
+  {
+   "source": "yzhums",
+   "kind": "blog",
+   "title": "Blog Posts for 2026 (Dynamics 365 Lab)",
+   "url": "https://yzhums.com/78094/",
+   "published": "2026-12-30",
+   "summary": "Another year, another collection of Business Central blog posts! 2026 has been a busy but rewarding year. I’ve continued exploring Microsoft Dynamics 365 Business Central, testing new features, trying out different development approaches, and sharing what I’ve learned along the way. I hope some of these posts have helped you solve a problem, discover something new, or simply save a little time in "
+  },
+  {
+   "source": "demiliani",
+   "kind": "blog",
    "title": "Model routing for LLMs with Azure OpenAI.",
    "url": "https://demiliani.com/2026/12/28/model-routing-for-llms-with-azure-openai/",
    "published": "2026-12-28",
    "summary": "When creating real-world AI solutions, not every question needs your most powerful AI model. Model routing is a small decision step that reads each request and sends it to the model that fits it best. Think of a company help desk. A password reset goes to first-level support, while a tricky production outage goes to a senior engineer. LLMs work the same way: “ Translate this sentence into Italian "
-  },
-  {
-   "source": "hougaard",
-   "kind": "youtube",
-   "title": "Dear Microsoft, all I want for Business Central is this :)",
-   "url": "https://www.youtube.com/watch?v=rTI5doKYr1M",
-   "published": "2026-12-28",
-   "summary": "Find more information at my blog https://www.hougaard.com or follow me on https://bsky.app/profile/hougaard.bsky.social Source code can be found here: https://github.com/hougaard/Youtube-Video-Sources"
-  },
-  {
-   "source": "waldo",
-   "kind": "blog",
-   "title": "Dozer: one window for all your AI Coding sessions (Codex, Claude, LocalAI, GhC)",
-   "url": "https://waldo.be/2026/12/27/dozer-one-window-for-all-your-claude-code-sessions/",
-   "published": "2026-12-27",
-   "summary": "I have a Claude account for work, and one of my own. I run sessions in a lot of project folders, on more than one Mac. And at some point, I noticed that I was spending my time on the wrong thing: finding out which session was waiting for me. You know how it goes. You give an agent a task and switch to another one. Ten minutes later you come back, and the first one has been waiting all that time .."
   }
  ],
  "links": {
